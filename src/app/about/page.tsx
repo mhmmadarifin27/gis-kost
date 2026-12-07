@@ -34,7 +34,7 @@ export default function AboutPage() {
   const maxBracket = Math.max(...summary.priceBrackets.map((b) => b.count));
 
   return (
-    <div className="flex min-h-[calc(100vh-3rem)] flex-col bg-slate-50">
+    <div className="flex min-h-[calc(100vh-4rem)] flex-col bg-slate-50">
       <main className="flex-1">
         {/* Deep Royal-Blue Cartographic Hero */}
         <section

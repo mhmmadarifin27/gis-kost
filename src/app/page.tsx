@@ -15,7 +15,7 @@ export default function HomePage() {
   return (
     <Suspense
       fallback={
-        <div className="flex h-[calc(100vh-3rem)] items-center justify-center bg-[#0d1620] text-sm text-slate-300">
+        <div className="flex h-[calc(100vh-4rem)] items-center justify-center bg-[#0d1620] text-sm text-slate-300">
           Menyiapkan Peta Interaktif SIG Kost Palembang...
         </div>
       }

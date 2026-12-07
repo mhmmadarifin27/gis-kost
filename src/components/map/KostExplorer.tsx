@@ -75,9 +75,9 @@ export default function KostExplorer({ initialKosts }: KostExplorerProps) {
 
   // Map layer & basemap state (Satellite default, switchable via bottom-left Lapisan widget)
   const [basemap, setBasemap] = useState<BasemapId>('satellite');
-  const [showSatelliteLabels, setShowSatelliteLabels] = useState(true);
+  const [showSatelliteLabels, setShowSatelliteLabels] = useState(false);
   const [showHeatmap, setShowHeatmap] = useState(false);
-  const [enableClustering, setEnableClustering] = useState(true);
+  const [enableClustering, setEnableClustering] = useState(false);
   const [fitBoundsSignal, setFitBoundsSignal] = useState(0);
 
   // Filters
@@ -401,7 +401,7 @@ export default function KostExplorer({ initialKosts }: KostExplorerProps) {
   };
 
   return (
-    <div className="relative flex h-[calc(100vh-3rem)] w-full overflow-hidden bg-[#0d1620]">
+    <div className="relative flex h-[calc(100vh-4rem)] w-full overflow-hidden bg-[#0d1620]">
       {/* ================= LEFT CHARCOAL VERTICAL ICON RAIL ================= */}
       <aside
         className={`z-[600] flex h-full shrink-0 flex-col justify-between border-r border-white/10 bg-[#1b1d21] text-slate-300 transition-[width] duration-200 select-none ${
