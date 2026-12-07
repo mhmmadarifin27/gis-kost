@@ -134,6 +134,7 @@ export default function KostExplorer({ initialKosts }: KostExplorerProps) {
 
     if (qs === '1') {
       setQuickSearchOpen(true);
+      window.history.replaceState(null, '', '/');
     }
     if (q) {
       setQuery(q);
