@@ -1,0 +1,5649 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "name": "SIG Kost Palembang",
+    "generatedAt": "2026-12-07T14:59:56.952Z",
+    "crs": "EPSG:4326 (WGS84)",
+    "totalFeatures": 154
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.775598,
+          -3.002057
+        ]
+      },
+      "properties": {
+        "id": "kost-001",
+        "namaKost": "3D Kost",
+        "alamat": "Jl. Harapan, Silaberanti, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30116",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.002057,
+        "longitude": 104.775598,
+        "jumlahKamar": 36,
+        "tipeKost": "Putra",
+        "hargaMin": 550000,
+        "hargaMax": 800000,
+        "hargaDisplay": "Rp550.000 – Rp800.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450004",
+            "nama": "Ryu Umam Mubarok",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.723699,
+          -2.986495
+        ]
+      },
+      "properties": {
+        "id": "kost-002",
+        "namaKost": "Alfiya Kost Exclusive",
+        "alamat": "Lorong Masjid Jl. Parameswara, No. 21, Bukit Baru, Kec. Ilir Barat. I, Kota Palembang, Sumatera Selatan 30131",
+        "kecamatan": "Ilir Barat I",
+        "latitude": -2.986495,
+        "longitude": 104.723699,
+        "jumlahKamar": 25,
+        "tipeKost": "Campuran",
+        "hargaMin": 1100000,
+        "hargaMax": 1100000,
+        "hargaDisplay": "Rp1.100.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450234",
+            "nama": "Hanif Arrizky",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.734604,
+          -2.979867
+        ]
+      },
+      "properties": {
+        "id": "kost-003",
+        "namaKost": "Almira Kos 2",
+        "alamat": "Lrg. Muhajirin IV Gg. Buyut V No.5116, RT.44/RW.13, Lorok Pakjo, Kec. Ilir Bar. I, Kota Palembang, Sumatera Selatan 30137",
+        "kecamatan": "Ilir Barat I",
+        "latitude": -2.979867,
+        "longitude": 104.734604,
+        "jumlahKamar": 10,
+        "tipeKost": "Campuran",
+        "hargaMin": 1600000,
+        "hargaMax": 1600000,
+        "hargaDisplay": "Rp1.600.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450003",
+            "nama": "Ahmad Yoga Pratama",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.787703,
+          -3.029739
+        ]
+      },
+      "properties": {
+        "id": "kost-004",
+        "namaKost": "Amalia Kost",
+        "alamat": "Jl. Perumahan Taman Ogan Permai No.21 Blok E7, Plaju Darat, Kec. Rambutan, Kota Palembang, Sumatera Selatan 30267",
+        "kecamatan": "Rambutan (Banyuasin)",
+        "latitude": -3.029739,
+        "longitude": 104.787703,
+        "jumlahKamar": 11,
+        "tipeKost": "Campuran",
+        "hargaMin": 1100000,
+        "hargaMax": 2000000,
+        "hargaDisplay": "Rp1.100.000 – Rp2.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450037",
+            "nama": "Raehan Pratama Sinaga",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.766388,
+          -3.009377
+        ]
+      },
+      "properties": {
+        "id": "kost-005",
+        "namaKost": "Anggrek Kost",
+        "alamat": "Jl. Panca Usaha 5, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30251",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.009377,
+        "longitude": 104.766388,
+        "jumlahKamar": 10,
+        "tipeKost": "Campuran",
+        "hargaMin": 850000,
+        "hargaMax": 850000,
+        "hargaDisplay": "Rp850.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450009",
+            "nama": "Nabila Athiyyah Ramadhani",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.72375,
+          -2.94509
+        ]
+      },
+      "properties": {
+        "id": "kost-006",
+        "namaKost": "AP Kost",
+        "alamat": "Jl. Sukamulya Raya No.3429A, RT.40/RW.06, Suka Bangun, Kec. Sukarami, Kota Palembang, Sumatera Selatan 30961",
+        "kecamatan": "Sukarami",
+        "latitude": -2.94509,
+        "longitude": 104.72375,
+        "jumlahKamar": 20,
+        "tipeKost": "Campuran",
+        "hargaMin": 1000000,
+        "hargaMax": 2000000,
+        "hargaDisplay": "Rp1.000.000 – Rp2.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450276",
+            "nama": "M Saeful",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.766638,
+          -3.018376
+        ]
+      },
+      "properties": {
+        "id": "kost-007",
+        "namaKost": "AR Kost",
+        "alamat": "Jl. Panca Usaha 5, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.018376,
+        "longitude": 104.766638,
+        "jumlahKamar": 18,
+        "tipeKost": "Putri",
+        "hargaMin": 1100000,
+        "hargaMax": 1100000,
+        "hargaDisplay": "Rp1.100.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450094",
+            "nama": "Meylinda",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.7667,
+          -2.99465
+        ]
+      },
+      "properties": {
+        "id": "kost-008",
+        "namaKost": "ARNI Kost",
+        "alamat": "Lorong Tangga Panjang 2 No 15",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -2.99465,
+        "longitude": 104.7667,
+        "jumlahKamar": 4,
+        "tipeKost": "Putri",
+        "hargaMin": 500000,
+        "hargaMax": 500000,
+        "hargaDisplay": "Rp500.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450110",
+            "nama": "Alya Salsabilla",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.766997,
+          -3.009482
+        ]
+      },
+      "properties": {
+        "id": "kost-009",
+        "namaKost": "Assalam Kos",
+        "alamat": "Jl. Panca Usaha Lrg. Usaha 2 No.41, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30267",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.009482,
+        "longitude": 104.766997,
+        "jumlahKamar": 16,
+        "tipeKost": "Putri",
+        "hargaMin": 670000,
+        "hargaMax": 670000,
+        "hargaDisplay": "Rp670.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450007",
+            "nama": "Nur Asti Pavita",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.788575,
+          -3.031887
+        ]
+      },
+      "properties": {
+        "id": "kost-010",
+        "namaKost": "Athiera Kost",
+        "alamat": "Perum, Jakabaring, Jl. Perumahan Taman Ogan Permai Jl. Gubernur H. A Bastari No.4, 15 Ulu, Kec. Rambutan, Kab. Banyuasin, Sumatera Selatan 30257, Indonesia",
+        "kecamatan": "Rambutan (Banyuasin)",
+        "latitude": -3.031887,
+        "longitude": 104.788575,
+        "jumlahKamar": 7,
+        "tipeKost": "Campuran",
+        "hargaMin": 1000000,
+        "hargaMax": 1600000,
+        "hargaDisplay": "Rp1.000.000 – Rp1.600.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang",
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450037",
+            "nama": "Raehan Pratama Sinaga",
+            "kelas": "Kelas Siang"
+          },
+          {
+            "nim": "23041450097",
+            "nama": "Aning Retno Prameswari",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 2,
+        "catatanData": "Digabung dari 2 entri survei identik (Kelas Siang & Kelas Pagi)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.806819,
+          -2.997917
+        ]
+      },
+      "properties": {
+        "id": "kost-011",
+        "namaKost": "Bedeng Buk Endah",
+        "alamat": "Dekat Kitchenset Wong Kito - Workshop & Interior Custom Palembang, Lorong Jama Jama No.45, Plaju Ulu, Kec. Plaju, Kota Palembang, Sumatera Selatan 30266",
+        "kecamatan": "Plaju",
+        "latitude": -2.997917,
+        "longitude": 104.806819,
+        "jumlahKamar": 4,
+        "tipeKost": "Campuran",
+        "hargaMin": 800000,
+        "hargaMax": 800000,
+        "hargaDisplay": "Rp800.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450121",
+            "nama": "Aishwarya Rai",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.779445,
+          -2.998811
+        ]
+      },
+      "properties": {
+        "id": "kost-012",
+        "namaKost": "Bedeng Hatta",
+        "alamat": "Lorong Plamboyan, Silaberanti, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30116",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -2.998811,
+        "longitude": 104.779445,
+        "jumlahKamar": 10,
+        "tipeKost": "Campuran",
+        "hargaMin": 800000,
+        "hargaMax": 800000,
+        "hargaDisplay": "Rp800.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450004",
+            "nama": "Ryu Umam Mubarok",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.776136,
+          -3.001929
+        ]
+      },
+      "properties": {
+        "id": "kost-013",
+        "namaKost": "Bedeng Tatik",
+        "alamat": "Jl. Harapan Lorong Aur Gading No.75, RT.24/RW.06, Silaberanti, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30116, Indonesia",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.001929,
+        "longitude": 104.776136,
+        "jumlahKamar": 5,
+        "tipeKost": "Campuran",
+        "hargaMin": 700000,
+        "hargaMax": 700000,
+        "hargaDisplay": "Rp700.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450037",
+            "nama": "Raehan Pratama Sinaga",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.724217,
+          -2.941021
+        ]
+      },
+      "properties": {
+        "id": "kost-014",
+        "namaKost": "D'CIA Kost",
+        "alamat": "Jl. R.A. Abusamah No.20, Suka Bangun, Kec. Sukarami, Kota Palembang, Sumatera Selatan 30961",
+        "kecamatan": "Sukarami",
+        "latitude": -2.941021,
+        "longitude": 104.724217,
+        "jumlahKamar": 5,
+        "tipeKost": "Campuran",
+        "hargaMin": 2000000,
+        "hargaMax": 3000000,
+        "hargaDisplay": "Rp2.000.000 – Rp3.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450276",
+            "nama": "M Saeful",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.729897,
+          -2.982895
+        ]
+      },
+      "properties": {
+        "id": "kost-015",
+        "namaKost": "Duta Kost",
+        "alamat": "Lorok Pakjo, Kec. Ilir Bar. I, Kota Palembang, Sumatera Selatan 30128",
+        "kecamatan": "Ilir Barat I",
+        "latitude": -2.982895,
+        "longitude": 104.729897,
+        "jumlahKamar": 13,
+        "tipeKost": "Campuran",
+        "hargaMin": 1900000,
+        "hargaMax": 2100000,
+        "hargaDisplay": "Rp1.900.000 – Rp2.100.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450187",
+            "nama": "M Ezra Hilmidin Kafa",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.788333,
+          -2.988439
+        ]
+      },
+      "properties": {
+        "id": "kost-016",
+        "namaKost": "Edo Kost",
+        "alamat": "Jl. Tangga Takat No.872 kel, Tangga Takat, Kec. Plaju, Kota Palembang, Sumatera Selatan 30266",
+        "kecamatan": "Plaju",
+        "latitude": -2.988439,
+        "longitude": 104.788333,
+        "jumlahKamar": 12,
+        "tipeKost": "Putri",
+        "hargaMin": 1000000,
+        "hargaMax": 1400000,
+        "hargaDisplay": "Rp1.000.000 – Rp1.400.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450012",
+            "nama": "Junita Indriani",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.768386,
+          -3.011459
+        ]
+      },
+      "properties": {
+        "id": "kost-017",
+        "namaKost": "Family Kost",
+        "alamat": "XQQ9+C9J, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30267",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.011459,
+        "longitude": 104.768386,
+        "jumlahKamar": 7,
+        "tipeKost": "Campuran",
+        "hargaMin": 700000,
+        "hargaMax": 700000,
+        "hargaDisplay": "Rp700.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450138",
+            "nama": "M. Ajie Saputra",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.77626,
+          -3.007005
+        ]
+      },
+      "properties": {
+        "id": "kost-018",
+        "namaKost": "Fatira Kost",
+        "alamat": "Komplek Jaka Permai Blok F3",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.007005,
+        "longitude": 104.77626,
+        "jumlahKamar": 13,
+        "tipeKost": "Campuran",
+        "hargaMin": 1500000,
+        "hargaMax": 1500000,
+        "hargaDisplay": "Rp1.500.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450027",
+            "nama": "Fadillah Rahma Putri Rizal",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.787517,
+          -2.989778
+        ]
+      },
+      "properties": {
+        "id": "kost-019",
+        "namaKost": "Gb Kost",
+        "alamat": "Jl. Komp. Nigata No.2, Tangga Takat, Kec. Seberang Ulu II, Kota Palembang, Sumatera Selatan 30111",
+        "kecamatan": "Seberang Ulu II",
+        "latitude": -2.989778,
+        "longitude": 104.787517,
+        "jumlahKamar": 14,
+        "tipeKost": "Campuran",
+        "hargaMin": 800000,
+        "hargaMax": 800000,
+        "hargaDisplay": "Rp800.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450012",
+            "nama": "Junita Indriani",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.786891,
+          -3.030437
+        ]
+      },
+      "properties": {
+        "id": "kost-020",
+        "namaKost": "Genteng Hijau Kost (Syariah)",
+        "alamat": "Jl. Perumahan Taman Ogan Permai, Sungai Kedukan, Kec. Rambutan, Kab. Banyuasin",
+        "kecamatan": "Rambutan (Banyuasin)",
+        "latitude": -3.030437,
+        "longitude": 104.786891,
+        "jumlahKamar": 24,
+        "tipeKost": "Campuran",
+        "hargaMin": 1200000,
+        "hargaMax": 1200000,
+        "hargaDisplay": "Rp1.200.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450068",
+            "nama": "Fadly Rachmandani",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.823287,
+          -3.055643
+        ]
+      },
+      "properties": {
+        "id": "kost-021",
+        "namaKost": "Ghandis Home",
+        "alamat": "WRVF+Q7P, Blk. E-F, Pangkalan Gelebak, Kec. Rambutan, Kab. Banyuasin, Sumatera Selatan 30967",
+        "kecamatan": "Rambutan (Banyuasin)",
+        "latitude": -3.055643,
+        "longitude": 104.823287,
+        "jumlahKamar": 2,
+        "tipeKost": "Putri",
+        "hargaMin": 700000,
+        "hargaMax": 700000,
+        "hargaDisplay": "Rp700.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450121",
+            "nama": "Aishwarya Rai",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.776099,
+          -3.006786
+        ]
+      },
+      "properties": {
+        "id": "kost-022",
+        "namaKost": "Gumeg Kost",
+        "alamat": "Komplek Jaka Permai Blok H8",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.006786,
+        "longitude": 104.776099,
+        "jumlahKamar": 15,
+        "tipeKost": "Putri",
+        "hargaMin": 1000000,
+        "hargaMax": 1000000,
+        "hargaDisplay": "Rp1.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450027",
+            "nama": "Fadillah Rahma Putri Rizal",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.713417,
+          -2.985135
+        ]
+      },
+      "properties": {
+        "id": "kost-023",
+        "namaKost": "Hasanah Kost",
+        "alamat": "Jl. Macan Kumbang I No.34, Demang Lebar Daun, Kec. Ilir Bar. I, Palembang",
+        "kecamatan": "Ilir Barat I",
+        "latitude": -2.985135,
+        "longitude": 104.713417,
+        "jumlahKamar": 10,
+        "tipeKost": "Campuran",
+        "hargaMin": 750000,
+        "hargaMax": 750000,
+        "hargaDisplay": "Rp750.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450225",
+            "nama": "M. Abdi Nugroho",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.784932,
+          -3.030921
+        ]
+      },
+      "properties": {
+        "id": "kost-024",
+        "namaKost": "HH White Kost",
+        "alamat": "15 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30267",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.030921,
+        "longitude": 104.784932,
+        "jumlahKamar": 24,
+        "tipeKost": "Campuran",
+        "hargaMin": 1200000,
+        "hargaMax": 1400000,
+        "hargaDisplay": "Rp1.200.000 – Rp1.400.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450055",
+            "nama": "Louis Intan Rizkyka",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.780973,
+          -3.001243
+        ]
+      },
+      "properties": {
+        "id": "kost-025",
+        "namaKost": "HS Kost",
+        "alamat": "Jl. Dempo Raya Jl.Banten IV Komp. Dempo Raya No.27, RT.31/RW.08, Silaberanti, Kecamatan Jakabaring, Kota Palembang, Sumatera Selatan 30116",
+        "kecamatan": "Seberang Ulu II",
+        "latitude": -3.001243,
+        "longitude": 104.780973,
+        "jumlahKamar": 30,
+        "tipeKost": "Campuran",
+        "hargaMin": 600000,
+        "hargaMax": 600000,
+        "hargaDisplay": "Rp600.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450199",
+            "nama": "Anisa Ramadhanti Pasaribu",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.745041,
+          -2.982872
+        ]
+      },
+      "properties": {
+        "id": "kost-026",
+        "namaKost": "Icon Residence Kost",
+        "alamat": "Jl. Kapten A. Rivai No.89, 26 Ilir, Kec. Bukit Kecil",
+        "kecamatan": "Bukit Kecil",
+        "latitude": -2.982872,
+        "longitude": 104.745041,
+        "jumlahKamar": 30,
+        "tipeKost": "Campuran",
+        "hargaMin": 1850000,
+        "hargaMax": 1850000,
+        "hargaDisplay": "Rp1.850.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450010",
+            "nama": "Muhammad Arifin",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.724022,
+          -2.986595
+        ]
+      },
+      "properties": {
+        "id": "kost-027",
+        "namaKost": "Inara Kost",
+        "alamat": "Jl. Masjid Jl. Parameswara No. 3, Bukit Baru, Kec. Ilir Barat. I, Kota Palembang, Sumatera Selatan 30138",
+        "kecamatan": "Ilir Barat I",
+        "latitude": -2.986595,
+        "longitude": 104.724022,
+        "jumlahKamar": 10,
+        "tipeKost": "Campuran",
+        "hargaMin": 850000,
+        "hargaMax": 850000,
+        "hargaDisplay": "Rp850.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450234",
+            "nama": "Hanif Arrizky",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.769028,
+          -3.012439
+        ]
+      },
+      "properties": {
+        "id": "kost-028",
+        "namaKost": "Indah Kost",
+        "alamat": "XQQ9+2HQ, Lr. Sila 1, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30267",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.012439,
+        "longitude": 104.769028,
+        "jumlahKamar": 5,
+        "tipeKost": "Putri",
+        "hargaMin": 1000000,
+        "hargaMax": 1000000,
+        "hargaDisplay": "Rp1.000.000/bln",
+        "hargaFlag": "corrected_outlier",
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450087",
+            "nama": "Rizki Faruli",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": "Data mentah tertulis \"Rp.10,000,000\" (indikasi typo angka nol / tarif tahunan), dinormalisasi ke Rp1.000.000/bln"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.769114,
+          -3.01219
+        ]
+      },
+      "properties": {
+        "id": "kost-029",
+        "namaKost": "Irena Kost",
+        "alamat": "Jl. Panca Usaha, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.01219,
+        "longitude": 104.769114,
+        "jumlahKamar": 6,
+        "tipeKost": "Putri",
+        "hargaMin": 950000,
+        "hargaMax": 950000,
+        "hargaDisplay": "Rp950.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450117",
+            "nama": "Alda Dwi Agustina",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.775956,
+          -2.999532
+        ]
+      },
+      "properties": {
+        "id": "kost-030",
+        "namaKost": "Khayla_home",
+        "alamat": "Gg. Satria 2, 8 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30116",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -2.999532,
+        "longitude": 104.775956,
+        "jumlahKamar": 24,
+        "tipeKost": "Campuran",
+        "hargaMin": 700000,
+        "hargaMax": 700000,
+        "hargaDisplay": "Rp700.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450155",
+            "nama": "M Dzulfikri Alifajri",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.775358,
+          -3.007494
+        ]
+      },
+      "properties": {
+        "id": "kost-031",
+        "namaKost": "Khiar Kost",
+        "alamat": "Komplek Jakapermai, Blok E Jl G.H H. Bastari No.7, 8 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30961",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.007494,
+        "longitude": 104.775358,
+        "jumlahKamar": 15,
+        "tipeKost": "Putri",
+        "hargaMin": 1500000,
+        "hargaMax": 1500000,
+        "hargaDisplay": "Rp1.500.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450026",
+            "nama": "Azkia",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.766652,
+          -2.995032
+        ]
+      },
+      "properties": {
+        "id": "kost-032",
+        "namaKost": "Kontrakan Bu Junai",
+        "alamat": "Lorong Tangga Panjang 2",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -2.995032,
+        "longitude": 104.766652,
+        "jumlahKamar": 8,
+        "tipeKost": "Campuran",
+        "hargaMin": 1500000,
+        "hargaMax": 1500000,
+        "hargaDisplay": "Rp1.500.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450110",
+            "nama": "Alya Salsabilla",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.773999,
+          -3.0025
+        ]
+      },
+      "properties": {
+        "id": "kost-033",
+        "namaKost": "Kontrakan Pratiwi",
+        "alamat": "Samping Poltabes, Jl. Harapan Jl. Jakabaring, Silaberanti, Kecamatan Seberang Ulu I, Kota Palembang",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.0025,
+        "longitude": 104.773999,
+        "jumlahKamar": 20,
+        "tipeKost": "Campuran",
+        "hargaMin": 900000,
+        "hargaMax": 900000,
+        "hargaDisplay": "Rp900.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450116",
+            "nama": "Rhaffi Ahmad Perdana",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.773677,
+          -3.002279
+        ]
+      },
+      "properties": {
+        "id": "kost-034",
+        "namaKost": "Kontrakan Wijaya",
+        "alamat": "Jl. Harapan No.32, RT.22/RW.05, Silaberanti, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30252",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.002279,
+        "longitude": 104.773677,
+        "jumlahKamar": 25,
+        "tipeKost": "Campuran",
+        "hargaMin": 700000,
+        "hargaMax": 800000,
+        "hargaDisplay": "Rp700.000 – Rp800.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang",
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450050",
+            "nama": "Azzahra Dwi Putri Widari",
+            "kelas": "Kelas Siang"
+          },
+          {
+            "nim": "23041450116",
+            "nama": "Rhaffi Ahmad Perdana",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 2,
+        "catatanData": "Digabung dari 2 entri survei identik (Kelas Siang & Kelas Pagi)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.767272,
+          -3.008432
+        ]
+      },
+      "properties": {
+        "id": "kost-035",
+        "namaKost": "Kos Biru Panca",
+        "alamat": "Jalan Panca Usaha",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.008432,
+        "longitude": 104.767272,
+        "jumlahKamar": 2,
+        "tipeKost": "Campuran",
+        "hargaMin": 1200000,
+        "hargaMax": 1200000,
+        "hargaDisplay": "Rp1.200.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450124",
+            "nama": "Adib Muhammad Maros",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.767561,
+          -2.995866
+        ]
+      },
+      "properties": {
+        "id": "kost-036",
+        "namaKost": "Kos Bu Hajah",
+        "alamat": "Jl KHA Azhari Lorong Sei Aur",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -2.995866,
+        "longitude": 104.767561,
+        "jumlahKamar": 6,
+        "tipeKost": "Putri",
+        "hargaMin": 750000,
+        "hargaMax": 750000,
+        "hargaDisplay": "Rp750.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450110",
+            "nama": "Alya Salsabilla",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.772541,
+          -3.008351
+        ]
+      },
+      "properties": {
+        "id": "kost-037",
+        "namaKost": "Kos Bu Tasni",
+        "alamat": "Lrg. Tembesu, 8 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30267",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.008351,
+        "longitude": 104.772541,
+        "jumlahKamar": 15,
+        "tipeKost": "Putri",
+        "hargaMin": 800000,
+        "hargaMax": 800000,
+        "hargaDisplay": "Rp800.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450061",
+            "nama": "M. Fahmi Abdillah",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.767371,
+          -3.002284
+        ]
+      },
+      "properties": {
+        "id": "kost-038",
+        "namaKost": "Kos Hj. Gemilia",
+        "alamat": "Jl. Bungaran 1, Kel. 8 Ulu, Kec. Seberang Ulu I (Jakabaring), Kota Palembang, Sumatera Selatan",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.002284,
+        "longitude": 104.767371,
+        "jumlahKamar": 8,
+        "tipeKost": "Campuran",
+        "hargaMin": 800000,
+        "hargaMax": 1000000,
+        "hargaDisplay": "Rp800.000 – Rp1.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450189",
+            "nama": "Muhammad Arif Marwandi",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.792215,
+          -2.993337
+        ]
+      },
+      "properties": {
+        "id": "kost-039",
+        "namaKost": "Kos Jaya IV",
+        "alamat": "Jl. Jaya 4 No.Kel, 16 Ulu, Kec. Seberang Ulu II, Kota Palembang, Sumatera Selatan 30265",
+        "kecamatan": "Seberang Ulu II",
+        "latitude": -2.993337,
+        "longitude": 104.792215,
+        "jumlahKamar": 8,
+        "tipeKost": "Campuran",
+        "hargaMin": 700000,
+        "hargaMax": 700000,
+        "hargaDisplay": "Rp700.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450155",
+            "nama": "M Dzulfikri Alifajri",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.715989,
+          -2.921402
+        ]
+      },
+      "properties": {
+        "id": "kost-040",
+        "namaKost": "Kos Mama Husna",
+        "alamat": "Jl. Lorong Asoka, Kebun Bunga, Kec. Sukarami, Kota Palembang, Sumatera Selatan 30153",
+        "kecamatan": "Sukarami",
+        "latitude": -2.921402,
+        "longitude": 104.715989,
+        "jumlahKamar": 10,
+        "tipeKost": "Campuran",
+        "hargaMin": 700000,
+        "hargaMax": 700000,
+        "hargaDisplay": "Rp700.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450041",
+            "nama": "Estiyani",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.77308,
+          -3.02293
+        ]
+      },
+      "properties": {
+        "id": "kost-041",
+        "namaKost": "Kos Pangeran Ratu",
+        "alamat": "arif Jakabaring, Jl. Pangeran Ratu Lorong Datuk Arip, 15 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30251",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.02293,
+        "longitude": 104.77308,
+        "jumlahKamar": 16,
+        "tipeKost": "Campuran",
+        "hargaMin": 1200000,
+        "hargaMax": 1200000,
+        "hargaDisplay": "Rp1.200.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450096",
+            "nama": "Jessica Azzahra",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.775117,
+          -3.007388
+        ]
+      },
+      "properties": {
+        "id": "kost-042",
+        "namaKost": "Kos Rezki",
+        "alamat": "komplek perumahan jaka permai, Jl. Gub H Bastari No.11, 8 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30267",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.007388,
+        "longitude": 104.775117,
+        "jumlahKamar": 10,
+        "tipeKost": "Putra",
+        "hargaMin": 850000,
+        "hargaMax": 850000,
+        "hargaDisplay": "Rp850.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450067",
+            "nama": "Muhamad Zaki Ramadhan",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.773,
+          -3.02323
+        ]
+      },
+      "properties": {
+        "id": "kost-043",
+        "namaKost": "Kos Santai",
+        "alamat": "arif Jakabaring, Jl. Pangeran Ratu Lorong Datuk Arip, 15 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30251",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.02323,
+        "longitude": 104.773,
+        "jumlahKamar": 7,
+        "tipeKost": "Putri",
+        "hargaMin": 1000000,
+        "hargaMax": 1000000,
+        "hargaDisplay": "Rp1.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450096",
+            "nama": "Jessica Azzahra",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": "Tambahkan tanda minus (-) untuk Lintang Selatan Palembang"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.777578,
+          -2.994239
+        ]
+      },
+      "properties": {
+        "id": "kost-044",
+        "namaKost": "Kos Vape Store",
+        "alamat": "Jl. Ahmad Yani / Jl. Abdul Kadir Lrg. Semangka, Kel. 13 Ulu, Kec. Seberang Ulu II, Kota Palembang",
+        "kecamatan": "Seberang Ulu II",
+        "latitude": -2.994239,
+        "longitude": 104.777578,
+        "jumlahKamar": 23,
+        "tipeKost": "Campuran",
+        "hargaMin": 850000,
+        "hargaMax": 1000000,
+        "hargaDisplay": "Rp850.000 – Rp1.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450075",
+            "nama": "My Rama Wijaya",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": "Rentang harga mentah terbalik (\"Rp1.000.000 - Rp850.000\"), diurutkan otomatis menjadi min-maks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.775194,
+          -2.99484
+        ]
+      },
+      "properties": {
+        "id": "kost-045",
+        "namaKost": "Kosan Manjah Madinah",
+        "alamat": "Jl. Jend. A. Yani Lrg. Gotong Royong No. 18, Kel. 11 Ulu, Kec. Seberang Ulu II, Kota Palembang",
+        "kecamatan": "Seberang Ulu II",
+        "latitude": -2.99484,
+        "longitude": 104.775194,
+        "jumlahKamar": 15,
+        "tipeKost": "Putri",
+        "hargaMin": 900000,
+        "hargaMax": 900000,
+        "hargaDisplay": "Rp900.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450075",
+            "nama": "My Rama Wijaya",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.777132,
+          -3.003608
+        ]
+      },
+      "properties": {
+        "id": "kost-046",
+        "namaKost": "Kosan MASBIKA",
+        "alamat": "Jalan Harapan Gang Pemandian No. 12, RT.42/RW.6, Kelurahan Silaberanti, Seberang Ulu I. Kosan MASBIKA warna cream 2 Tingkat Nomor M2, KOTA PALEMBANG, SEBERANG ULU I, SUMATERA SELATAN",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.003608,
+        "longitude": 104.777132,
+        "jumlahKamar": 8,
+        "tipeKost": "Campuran",
+        "hargaMin": 750000,
+        "hargaMax": 950000,
+        "hargaDisplay": "Rp750.000 – Rp950.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450144",
+            "nama": "Dimas Agung Subayu",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.768144,
+          -3.015238
+        ]
+      },
+      "properties": {
+        "id": "kost-047",
+        "namaKost": "Kosan Zee",
+        "alamat": "Jl. Panca Usaha 5, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30251",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.015238,
+        "longitude": 104.768144,
+        "jumlahKamar": 8,
+        "tipeKost": "Campuran",
+        "hargaMin": 850000,
+        "hargaMax": 950000,
+        "hargaDisplay": "Rp850.000 – Rp950.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450075",
+            "nama": "My Rama Wijaya",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.777366,
+          -2.993758
+        ]
+      },
+      "properties": {
+        "id": "kost-048",
+        "namaKost": "Kost 3 Putra",
+        "alamat": "Lrg. Dua Saudara No.667, 13 Ulu, Kec. Seberang Ulu II, Kota Palembang, Sumatera Selatan 30111",
+        "kecamatan": "Seberang Ulu II",
+        "latitude": -2.993758,
+        "longitude": 104.777366,
+        "jumlahKamar": 16,
+        "tipeKost": "Putri",
+        "hargaMin": 800000,
+        "hargaMax": 800000,
+        "hargaDisplay": "Rp800.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450050",
+            "nama": "Azzahra Dwi Putri Widari",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.790627,
+          -3.039931
+        ]
+      },
+      "properties": {
+        "id": "kost-049",
+        "namaKost": "Kost Abu Abu",
+        "alamat": "perumahan griya Sumsel sejahtera (gss) ,blok B, Jl. Opi Raya, Sungai Kedukan, Kec. Rambutan, Kab. Banyuasin, Sumatera Selatan 30967",
+        "kecamatan": "Rambutan (Banyuasin)",
+        "latitude": -3.039931,
+        "longitude": 104.790627,
+        "jumlahKamar": 16,
+        "tipeKost": "Campuran",
+        "hargaMin": 700000,
+        "hargaMax": 700000,
+        "hargaDisplay": "Rp700.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450139",
+            "nama": "Fauzan Aziman Putra",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.76752,
+          -3.013171
+        ]
+      },
+      "properties": {
+        "id": "kost-050",
+        "namaKost": "Kost Adith",
+        "alamat": "Jl. Panca Usaha Lrg. Usaha 2 No.2172, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30254",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.013171,
+        "longitude": 104.76752,
+        "jumlahKamar": 10,
+        "tipeKost": "Campuran",
+        "hargaMin": 916000,
+        "hargaMax": 950000,
+        "hargaDisplay": "Rp916.000 – Rp950.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang",
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450199",
+            "nama": "Anisa Ramadhanti Pasaribu",
+            "kelas": "Kelas Siang"
+          },
+          {
+            "nim": "23051450282",
+            "nama": "Attila Reqqi Arbhatsyah",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 2,
+        "catatanData": "Digabung dari 2 entri survei identik (Kelas Siang & Kelas Pagi)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.767907,
+          -3.012766
+        ]
+      },
+      "properties": {
+        "id": "kost-051",
+        "namaKost": "Kost Aditya",
+        "alamat": "Dekat Palembang, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30267",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.012766,
+        "longitude": 104.767907,
+        "jumlahKamar": 7,
+        "tipeKost": "Putri",
+        "hargaMin": 600000,
+        "hargaMax": 600000,
+        "hargaDisplay": "Rp600.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450087",
+            "nama": "Rizki Faruli",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.702037,
+          -2.919104
+        ]
+      },
+      "properties": {
+        "id": "kost-052",
+        "namaKost": "Kost Adzka",
+        "alamat": "Jln perindustrian 2 komp villa sukarami permai, Blk. E No.2, RT.59/RW.01, Kebun Bunga, Kec. Sukarami, Kota Palembang, 30961",
+        "kecamatan": "Sukarami",
+        "latitude": -2.919104,
+        "longitude": 104.702037,
+        "jumlahKamar": 15,
+        "tipeKost": "Campuran",
+        "hargaMin": 750000,
+        "hargaMax": 750000,
+        "hargaDisplay": "Rp750.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450041",
+            "nama": "Estiyani",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.7908,
+          -3.040893
+        ]
+      },
+      "properties": {
+        "id": "kost-053",
+        "namaKost": "Kost Agung Jakabaring Palembang",
+        "alamat": "Perumahan GSS Blok E No. 2, Sungai Kedukan, Kec. Rambutan, Kota Palembang, Sumatera Selatan 30257",
+        "kecamatan": "Rambutan (Banyuasin)",
+        "latitude": -3.040893,
+        "longitude": 104.7908,
+        "jumlahKamar": 12,
+        "tipeKost": "Campuran",
+        "hargaMin": 850000,
+        "hargaMax": 850000,
+        "hargaDisplay": "Rp850.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450097",
+            "nama": "Aning Retno Prameswari",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.76882,
+          -3.00478
+        ]
+      },
+      "properties": {
+        "id": "kost-054",
+        "namaKost": "Kost Akai & Ombai",
+        "alamat": "Jl. Bungaran IV, 7 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30111",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.00478,
+        "longitude": 104.76882,
+        "jumlahKamar": 8,
+        "tipeKost": "Campuran",
+        "hargaMin": 700000,
+        "hargaMax": 1000000,
+        "hargaDisplay": "Rp700.000 – Rp1.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450078",
+            "nama": "Dimas Prasetyo",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.769374,
+          -3.006677
+        ]
+      },
+      "properties": {
+        "id": "kost-055",
+        "namaKost": "Kost Almawati",
+        "alamat": "Jl. Bungaran V, RT.17/RW.03, 8 Ulu, Jakabaring, Palembang",
+        "kecamatan": "Jakabaring",
+        "latitude": -3.006677,
+        "longitude": 104.769374,
+        "jumlahKamar": 4,
+        "tipeKost": "Campuran",
+        "hargaMin": 650000,
+        "hargaMax": 650000,
+        "hargaDisplay": "Rp650.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450071",
+            "nama": "Deni Ardiansah",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.777802,
+          -2.999455
+        ]
+      },
+      "properties": {
+        "id": "kost-056",
+        "namaKost": "Kost Anindya",
+        "alamat": "Silaberanti Lrg Flamboyant",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -2.999455,
+        "longitude": 104.777802,
+        "jumlahKamar": 6,
+        "tipeKost": "Putri",
+        "hargaMin": 1100000,
+        "hargaMax": 1100000,
+        "hargaDisplay": "Rp1.100.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450266",
+            "nama": "Siti Monalisa",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.725073,
+          -3.005853
+        ]
+      },
+      "properties": {
+        "id": "kost-057",
+        "namaKost": "Kost Assalam",
+        "alamat": "Jl As salam Perumahan Villa As salam II, Bukit Lama, Kec. Ilir Bar. I",
+        "kecamatan": "Ilir Barat I",
+        "latitude": -3.005853,
+        "longitude": 104.725073,
+        "jumlahKamar": 6,
+        "tipeKost": "Campuran",
+        "hargaMin": 1300000,
+        "hargaMax": 1300000,
+        "hargaDisplay": "Rp1.300.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450114",
+            "nama": "Akram Nouval Anaz",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.774741,
+          -2.996384
+        ]
+      },
+      "properties": {
+        "id": "kost-058",
+        "namaKost": "Kost Bahagia",
+        "alamat": "Lorong Bahagia, Jl. Jenderal Ahmad Yani 9/10 Ulu, Kec. Seberang Ulu II, Kota Palembang, Sumatera Selatan 30116",
+        "kecamatan": "Seberang Ulu II",
+        "latitude": -2.996384,
+        "longitude": 104.774741,
+        "jumlahKamar": 100,
+        "tipeKost": "Campuran",
+        "hargaMin": 800000,
+        "hargaMax": 1200000,
+        "hargaDisplay": "Rp800.000 – Rp1.200.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450187",
+            "nama": "M Ezra Hilmidin Kafa",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.732822,
+          -2.980885
+        ]
+      },
+      "properties": {
+        "id": "kost-059",
+        "namaKost": "Kost Bahagia",
+        "alamat": "Lrg. Muhajirin IV Gg. Keluarga No.77, Lorok Pakjo, Kec. Ilir Bar. I, Kota Palembang, Sumatera Selatan 30128",
+        "kecamatan": "Ilir Barat I",
+        "latitude": -2.980885,
+        "longitude": 104.732822,
+        "jumlahKamar": 12,
+        "tipeKost": "Putri",
+        "hargaMin": 1166000,
+        "hargaMax": 1166000,
+        "hargaDisplay": "Rp1.166.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450003",
+            "nama": "Ahmad Yoga Pratama",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.775986,
+          -3.007407
+        ]
+      },
+      "properties": {
+        "id": "kost-060",
+        "namaKost": "Kost Barokah",
+        "alamat": "blok E komplek perumahan jaka permai, Jl. Gub H Bastari No.11, 8 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30267",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.007407,
+        "longitude": 104.775986,
+        "jumlahKamar": 25,
+        "tipeKost": "Campuran",
+        "hargaMin": 850000,
+        "hargaMax": 850000,
+        "hargaDisplay": "Rp850.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450067",
+            "nama": "Muhamad Zaki Ramadhan",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.775671,
+          -3.007107
+        ]
+      },
+      "properties": {
+        "id": "kost-061",
+        "namaKost": "Kost Barokah 3",
+        "alamat": "Perum Jaka Permai, Jl. Gub H Bastari No. 10 Blok C, 8 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30254",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.007107,
+        "longitude": 104.775671,
+        "jumlahKamar": 25,
+        "tipeKost": "Putri",
+        "hargaMin": 850000,
+        "hargaMax": 1000000,
+        "hargaDisplay": "Rp850.000 – Rp1.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang",
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450009",
+            "nama": "Nabila Athiyyah Ramadhani",
+            "kelas": "Kelas Siang"
+          },
+          {
+            "nim": "23051450214",
+            "nama": "Triamita Meiliana",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 2,
+        "catatanData": "Digabung dari 2 entri survei identik (Kelas Siang & Kelas Pagi)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.789889,
+          -3.044896
+        ]
+      },
+      "properties": {
+        "id": "kost-062",
+        "namaKost": "Kost Bedeng Hijau GSS",
+        "alamat": "Jl. haji Alex Nordein Sumsel Sejahtera (gss) Sungai Kedukan, Kec. Rambutan, Kab. Banyuasin, Sumatera Selatan 30967",
+        "kecamatan": "Rambutan (Banyuasin)",
+        "latitude": -3.044896,
+        "longitude": 104.789889,
+        "jumlahKamar": 12,
+        "tipeKost": "Campuran",
+        "hargaMin": 800000,
+        "hargaMax": 800000,
+        "hargaDisplay": "Rp800.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450139",
+            "nama": "Fauzan Aziman Putra",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.76777,
+          -3.008444
+        ]
+      },
+      "properties": {
+        "id": "kost-063",
+        "namaKost": "Kost Bu Lis",
+        "alamat": "XQR9+H54, Lorong Mawar, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30267",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.008444,
+        "longitude": 104.76777,
+        "jumlahKamar": 2,
+        "tipeKost": "Campuran",
+        "hargaMin": 800000,
+        "hargaMax": 800000,
+        "hargaDisplay": "Rp800.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450052",
+            "nama": "Dwi Indah Ramadhani",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.772438,
+          -3.006563
+        ]
+      },
+      "properties": {
+        "id": "kost-064",
+        "namaKost": "Kost Bu Mala",
+        "alamat": "8 Ulu, Kecamatan Seberang Ulu I, Kota Palembang",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.006563,
+        "longitude": 104.772438,
+        "jumlahKamar": 8,
+        "tipeKost": "Putri",
+        "hargaMin": 1000000,
+        "hargaMax": 1000000,
+        "hargaDisplay": "Rp1.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450156",
+            "nama": "Aulia Berliana Shanti",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.776798,
+          -2.999295
+        ]
+      },
+      "properties": {
+        "id": "kost-065",
+        "namaKost": "Kost Bu Wati",
+        "alamat": "Gang Satria 2. jl.Silaberanti, Seberang ULU I, Kota Palembang, Sumatera Selatan",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -2.999295,
+        "longitude": 104.776798,
+        "jumlahKamar": 8,
+        "tipeKost": "Putra",
+        "hargaMin": 1000000,
+        "hargaMax": 1000000,
+        "hargaDisplay": "Rp1.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450144",
+            "nama": "Dimas Agung Subayu",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.730581,
+          -2.979666
+        ]
+      },
+      "properties": {
+        "id": "kost-066",
+        "namaKost": "Kost Bukit 168",
+        "alamat": "Jl. Sungai Sahang No.5341, Lorok Pakjo, Kec. Ilir Bar. I, Kota Palembang, Sumatera Selatan 30151",
+        "kecamatan": "Ilir Barat I",
+        "latitude": -2.979666,
+        "longitude": 104.730581,
+        "jumlahKamar": 30,
+        "tipeKost": "Campuran",
+        "hargaMin": 1500000,
+        "hargaMax": 1500000,
+        "hargaDisplay": "Rp1.500.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450003",
+            "nama": "Ahmad Yoga Pratama",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.740323,
+          -2.942377
+        ]
+      },
+      "properties": {
+        "id": "kost-067",
+        "namaKost": "Kost Bundo",
+        "alamat": "Suka, Frellia Residence (Kos Bundo, Jl. Brigjen Dr. H. Noesmir No.B11-B12, Bangun, Kec. Sukarami, Kota Palembang, Sumatera Selatan 30961",
+        "kecamatan": "Sukarami",
+        "latitude": -2.942377,
+        "longitude": 104.740323,
+        "jumlahKamar": 5,
+        "tipeKost": "Putri",
+        "hargaMin": 1300000,
+        "hargaMax": 1300000,
+        "hargaDisplay": "Rp1.300.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450085",
+            "nama": "M. Luqman Al Fauzan",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.786951,
+          -2.990249
+        ]
+      },
+      "properties": {
+        "id": "kost-068",
+        "namaKost": "Kost Cemara",
+        "alamat": "Jl. Jenderal Ahmad Yani Jl. Komp. Nigata, Tangga Takat, Kec. Seberang Ulu II, Kota Palembang, Sumatera Selatan 30111",
+        "kecamatan": "Seberang Ulu II",
+        "latitude": -2.990249,
+        "longitude": 104.786951,
+        "jumlahKamar": 6,
+        "tipeKost": "Putri",
+        "hargaMin": 850000,
+        "hargaMax": 850000,
+        "hargaDisplay": "Rp850.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450053",
+            "nama": "Rahma Putri",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.791312,
+          -3.0413
+        ]
+      },
+      "properties": {
+        "id": "kost-069",
+        "namaKost": "Kost Ceria",
+        "alamat": "perumahan griya Sumsel sejahtera (gss) ,blok f 36, Jl. Opi Raya, Sungai Kedukan, Kec. Rambutan, Kab. Banyuasin, Sumatera Selatan 30967",
+        "kecamatan": "Rambutan (Banyuasin)",
+        "latitude": -3.0413,
+        "longitude": 104.791312,
+        "jumlahKamar": 9,
+        "tipeKost": "Campuran",
+        "hargaMin": 800000,
+        "hargaMax": 800000,
+        "hargaDisplay": "Rp800.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450139",
+            "nama": "Fauzan Aziman Putra",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.766434,
+          -3.011876
+        ]
+      },
+      "properties": {
+        "id": "kost-070",
+        "namaKost": "Kost D'Jhon",
+        "alamat": "Lrg. Usaha I, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30267",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.011876,
+        "longitude": 104.766434,
+        "jumlahKamar": 12,
+        "tipeKost": "Campuran",
+        "hargaMin": 785000,
+        "hargaMax": 785000,
+        "hargaDisplay": "Rp785.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450073",
+            "nama": "Khalista Azzahra Pratamia",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.786562,
+          -3.031988
+        ]
+      },
+      "properties": {
+        "id": "kost-071",
+        "namaKost": "Kost Damai",
+        "alamat": "Perumahan taman Ogan permai( genteng hijau, Jl. Perjuangan II No.07, Sungai Kedukan, Kec. Rambutan, Kab. Banyuasin, Sumatera Selatan 30267",
+        "kecamatan": "Rambutan (Banyuasin)",
+        "latitude": -3.031988,
+        "longitude": 104.786562,
+        "jumlahKamar": 7,
+        "tipeKost": "Campuran",
+        "hargaMin": 1300000,
+        "hargaMax": 1300000,
+        "hargaDisplay": "Rp1.300.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450097",
+            "nama": "Aning Retno Prameswari",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.773795,
+          -3.002252
+        ]
+      },
+      "properties": {
+        "id": "kost-072",
+        "namaKost": "Kost Dika",
+        "alamat": "Jl. Harapan No.32, RT.22/RW.05, Silaberanti, Kecamatan Seberang Ulu I, Kota Palembang",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.002252,
+        "longitude": 104.773795,
+        "jumlahKamar": 8,
+        "tipeKost": "Campuran",
+        "hargaMin": 800000,
+        "hargaMax": 800000,
+        "hargaDisplay": "Rp800.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450116",
+            "nama": "Rhaffi Ahmad Perdana",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.77927,
+          -2.998632
+        ]
+      },
+      "properties": {
+        "id": "kost-073",
+        "namaKost": "Kost Dipa",
+        "alamat": "Silaberanti Lrg Flamboyant",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -2.998632,
+        "longitude": 104.77927,
+        "jumlahKamar": 7,
+        "tipeKost": "Putri",
+        "hargaMin": 1000000,
+        "hargaMax": 1000000,
+        "hargaDisplay": "Rp1.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450266",
+            "nama": "Siti Monalisa",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.738362,
+          -2.975211
+        ]
+      },
+      "properties": {
+        "id": "kost-074",
+        "namaKost": "Kost Dwikora",
+        "alamat": "Jl. Sriwijaya, Demang Lebar Daun, Ilir Barat I, Palembang",
+        "kecamatan": "Ilir Barat I",
+        "latitude": -2.975211,
+        "longitude": 104.738362,
+        "jumlahKamar": 20,
+        "tipeKost": "Campuran",
+        "hargaMin": 1600000,
+        "hargaMax": 1600000,
+        "hargaDisplay": "Rp1.600.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450225",
+            "nama": "M. Abdi Nugroho",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.731445,
+          -3.009697
+        ]
+      },
+      "properties": {
+        "id": "kost-075",
+        "namaKost": "Kost Elis",
+        "alamat": "Jl. PDAM Lr. Hibah II, Kelurahan Bukit Lama, Kecamatan Ilir Barat I, Kota Palembang",
+        "kecamatan": "Ilir Barat I",
+        "latitude": -3.009697,
+        "longitude": 104.731445,
+        "jumlahKamar": 10,
+        "tipeKost": "Campuran",
+        "hargaMin": 1200000,
+        "hargaMax": 1200000,
+        "hargaDisplay": "Rp1.200.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450228",
+            "nama": "Muhammad Naufal",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.772964,
+          -3.022996
+        ]
+      },
+      "properties": {
+        "id": "kost-076",
+        "namaKost": "Kost Fatimah",
+        "alamat": "Jl. Pangeran Ratu, Lorong Datuk Arip, 15 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30251",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.022996,
+        "longitude": 104.772964,
+        "jumlahKamar": 10,
+        "tipeKost": "Putri",
+        "hargaMin": 900000,
+        "hargaMax": 1000000,
+        "hargaDisplay": "Rp900.000 – Rp1.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang",
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450143",
+            "nama": "M. Rizki Asshidiqie",
+            "kelas": "Kelas Siang"
+          },
+          {
+            "nim": "23041450096",
+            "nama": "Jessica Azzahra",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 2,
+        "catatanData": "Digabung dari 2 entri survei identik (Kelas Siang & Kelas Pagi)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.779703,
+          -3.037639
+        ]
+      },
+      "properties": {
+        "id": "kost-077",
+        "namaKost": "Kost Fikri",
+        "alamat": "XQ6H+WRQ, Jl. Pangeran Ratu, 15 Ulu, Kec. Pemulutan, Kota Palembang, Sumatera Selatan 30967",
+        "kecamatan": "Pemulutan (Ogan Ilir)",
+        "latitude": -3.037639,
+        "longitude": 104.779703,
+        "jumlahKamar": 6,
+        "tipeKost": "Campuran",
+        "hargaMin": 1200000,
+        "hargaMax": 1200000,
+        "hargaDisplay": "Rp1.200.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450163",
+            "nama": "Awang Pramana Okta Rio",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.767432,
+          -3.013937
+        ]
+      },
+      "properties": {
+        "id": "kost-078",
+        "namaKost": "Kost FredyDewi A",
+        "alamat": "Jl. Panca Usaha Lorong Halim I, RT.49/RW.10, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.013937,
+        "longitude": 104.767432,
+        "jumlahKamar": 14,
+        "tipeKost": "Putri",
+        "hargaMin": 1000000,
+        "hargaMax": 1200000,
+        "hargaDisplay": "Rp1.000.000 – Rp1.200.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang",
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450191",
+            "nama": "Kana Miatha Syartin",
+            "kelas": "Kelas Siang"
+          },
+          {
+            "nim": "23041450094",
+            "nama": "Meylinda",
+            "kelas": "Kelas Pagi"
+          },
+          {
+            "nim": "23051450282",
+            "nama": "Attila Reqqi Arbhatsyah",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 3,
+        "catatanData": "Digabung dari 3 entri survei identik (Kelas Siang & Kelas Pagi)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.773247,
+          -3.014365
+        ]
+      },
+      "properties": {
+        "id": "kost-079",
+        "namaKost": "Kost FredyDewi B",
+        "alamat": "5 Ulu, Seberang Ulu I, Palembang City, South Sumatra 30267",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.014365,
+        "longitude": 104.773247,
+        "jumlahKamar": 9,
+        "tipeKost": "Putri",
+        "hargaMin": 1000000,
+        "hargaMax": 1000000,
+        "hargaDisplay": "Rp1.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450191",
+            "nama": "Kana Miatha Syartin",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.767978,
+          -3.013091
+        ]
+      },
+      "properties": {
+        "id": "kost-080",
+        "namaKost": "Kost FredyDewi C",
+        "alamat": "Jl. Panca Usaha Lrg. Usaha 2 No.2173, RT.49/RW.10, 5 Ulu, Kec. Seberang Ulu I, Kota Palembang, Sumatera Selatan 30254",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.013091,
+        "longitude": 104.767978,
+        "jumlahKamar": 20,
+        "tipeKost": "Putri",
+        "hargaMin": 1200000,
+        "hargaMax": 1200000,
+        "hargaDisplay": "Rp1.200.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450191",
+            "nama": "Kana Miatha Syartin",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.76668,
+          -3.014027
+        ]
+      },
+      "properties": {
+        "id": "kost-081",
+        "namaKost": "Kost H. Zufri Sibarani",
+        "alamat": "Jl. Panca Usaha Lorong Halim I, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.014027,
+        "longitude": 104.76668,
+        "jumlahKamar": 4,
+        "tipeKost": "Campuran",
+        "hargaMin": 800000,
+        "hargaMax": 800000,
+        "hargaDisplay": "Rp800.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450094",
+            "nama": "Meylinda",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.76959,
+          -3.00358
+        ]
+      },
+      "properties": {
+        "id": "kost-082",
+        "namaKost": "Kost H.Sutiyono",
+        "alamat": "Jl. Bungaran IV, 7 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30111",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.00358,
+        "longitude": 104.76959,
+        "jumlahKamar": 8,
+        "tipeKost": "Campuran",
+        "hargaMin": 850000,
+        "hargaMax": 850000,
+        "hargaDisplay": "Rp850.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450078",
+            "nama": "Dimas Prasetyo",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.771733,
+          -3.007577
+        ]
+      },
+      "properties": {
+        "id": "kost-083",
+        "namaKost": "Kost Hamas",
+        "alamat": "Lrg. Tembesu, 8 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30267",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.007577,
+        "longitude": 104.771733,
+        "jumlahKamar": 6,
+        "tipeKost": "Campuran",
+        "hargaMin": 1000000,
+        "hargaMax": 1000000,
+        "hargaDisplay": "Rp1.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450141",
+            "nama": "Eriel Budiman",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.773699,
+          -3.001868
+        ]
+      },
+      "properties": {
+        "id": "kost-084",
+        "namaKost": "Kost Hijau",
+        "alamat": "Silaberanti, Kota Palembang, Sumatera Selatan",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.001868,
+        "longitude": 104.773699,
+        "jumlahKamar": 7,
+        "tipeKost": "Campuran",
+        "hargaMin": 800000,
+        "hargaMax": 800000,
+        "hargaDisplay": "Rp800.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450034",
+            "nama": "Rizqyananda Iqlima Fitriani",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.738068,
+          -2.941002
+        ]
+      },
+      "properties": {
+        "id": "kost-085",
+        "namaKost": "Kost Humaira",
+        "alamat": "Lorong Pasmah No.2761, Suka Bangun, Kec. Sukarami, Kota Palembang, Sumatera Selatan 30961",
+        "kecamatan": "Sukarami",
+        "latitude": -2.941002,
+        "longitude": 104.738068,
+        "jumlahKamar": 14,
+        "tipeKost": "Putri",
+        "hargaMin": 800000,
+        "hargaMax": 800000,
+        "hargaDisplay": "Rp800.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450085",
+            "nama": "M. Luqman Al Fauzan",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.784215,
+          -2.990881
+        ]
+      },
+      "properties": {
+        "id": "kost-086",
+        "namaKost": "Kost Ibu Nar",
+        "alamat": "Jl. Jenderal Ahmad Yani, Tangga Takat, Kec. Seberang Ulu II, Kota Palembang, Sumatera Selatan 30111",
+        "kecamatan": "Seberang Ulu II",
+        "latitude": -2.990881,
+        "longitude": 104.784215,
+        "jumlahKamar": 9,
+        "tipeKost": "Putri",
+        "hargaMin": 800000,
+        "hargaMax": 800000,
+        "hargaDisplay": "Rp800.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450053",
+            "nama": "Rahma Putri",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.768447,
+          -3.013131
+        ]
+      },
+      "properties": {
+        "id": "kost-087",
+        "namaKost": "Kost Ida Ansyori",
+        "alamat": "Jl. Panca Usaha No.5, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30267",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.013131,
+        "longitude": 104.768447,
+        "jumlahKamar": 6,
+        "tipeKost": "Putri",
+        "hargaMin": 1000000,
+        "hargaMax": 1000000,
+        "hargaDisplay": "Rp1.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450282",
+            "nama": "Attila Reqqi Arbhatsyah",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.769676,
+          -3.00535
+        ]
+      },
+      "properties": {
+        "id": "kost-088",
+        "namaKost": "Kost Ilyas",
+        "alamat": "Jl. Bungaran V, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30267",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.00535,
+        "longitude": 104.769676,
+        "jumlahKamar": 8,
+        "tipeKost": "Campuran",
+        "hargaMin": 600000,
+        "hargaMax": 600000,
+        "hargaDisplay": "Rp600.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450034",
+            "nama": "Rizqyananda Iqlima Fitriani",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.765314,
+          -3.007226
+        ]
+      },
+      "properties": {
+        "id": "kost-089",
+        "namaKost": "Kost Jeni",
+        "alamat": "Jl. Panca Usaha, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30267",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.007226,
+        "longitude": 104.765314,
+        "jumlahKamar": 7,
+        "tipeKost": "Campuran",
+        "hargaMin": 650000,
+        "hargaMax": 650000,
+        "hargaDisplay": "Rp650.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang",
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450129",
+            "nama": "Dalvin Arya Danu",
+            "kelas": "Kelas Siang"
+          },
+          {
+            "nim": "23041450125",
+            "nama": "Adib Muhammad Maros",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 2,
+        "catatanData": "Digabung dari 2 entri survei identik (Kelas Siang & Kelas Pagi)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.782337,
+          -2.998812
+        ]
+      },
+      "properties": {
+        "id": "kost-090",
+        "namaKost": "Kost Jeumpa 1&2",
+        "alamat": "Jalan Banten 3",
+        "kecamatan": "Seberang Ulu II",
+        "latitude": -2.998812,
+        "longitude": 104.782337,
+        "jumlahKamar": 45,
+        "tipeKost": "Putri",
+        "hargaMin": 1200000,
+        "hargaMax": 1200000,
+        "hargaDisplay": "Rp1.200.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450274",
+            "nama": "Muhammad Adli Giffari",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.733727,
+          -2.977952
+        ]
+      },
+      "properties": {
+        "id": "kost-091",
+        "namaKost": "Kost Kokoh",
+        "alamat": "Gg. Buyut II, Lorok Pakjo, Kec. Ilir Bar. I, Kota Palembang, Sumatera Selatan",
+        "kecamatan": "Ilir Barat I",
+        "latitude": -2.977952,
+        "longitude": 104.733727,
+        "jumlahKamar": 12,
+        "tipeKost": "Campuran",
+        "hargaMin": 700000,
+        "hargaMax": 700000,
+        "hargaDisplay": "Rp700.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450073",
+            "nama": "Khalista Azzahra Pratamia",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.775249,
+          -2.991477
+        ]
+      },
+      "properties": {
+        "id": "kost-092",
+        "namaKost": "Kost Lexus",
+        "alamat": "2Q5G+CF3, Lrg. Pulo, 13 Ulu, Kec. Seberang Ulu II, Kota Palembang, Sumatera Selatan 30111",
+        "kecamatan": "Seberang Ulu II",
+        "latitude": -2.991477,
+        "longitude": 104.775249,
+        "jumlahKamar": 9,
+        "tipeKost": "Campuran",
+        "hargaMin": 1000000,
+        "hargaMax": 1000000,
+        "hargaDisplay": "Rp1.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450103",
+            "nama": "Popy Sapira",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.778122,
+          -2.992373
+        ]
+      },
+      "properties": {
+        "id": "kost-093",
+        "namaKost": "Kost Malyani",
+        "alamat": "Lrg. 2 Saudara, Gg Jeruk, 13 Ulu, Kecamatan Seberang Ulu II, Kota Palembang, Sumatera Selatan 30261",
+        "kecamatan": "Seberang Ulu II",
+        "latitude": -2.992373,
+        "longitude": 104.778122,
+        "jumlahKamar": 10,
+        "tipeKost": "Campuran",
+        "hargaMin": 700000,
+        "hargaMax": 700000,
+        "hargaDisplay": "Rp700.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450199",
+            "nama": "Anisa Ramadhanti Pasaribu",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.718348,
+          -2.940579
+        ]
+      },
+      "properties": {
+        "id": "kost-094",
+        "namaKost": "Kost Mami Peny",
+        "alamat": "Jl. Sukabangun I Lorong keluarga, Suka Bangun, Kec. Sukarami, Kota Palembang, Sumatera Selatan 30151",
+        "kecamatan": "Sukarami",
+        "latitude": -2.940579,
+        "longitude": 104.718348,
+        "jumlahKamar": 5,
+        "tipeKost": "Campuran",
+        "hargaMin": 800000,
+        "hargaMax": 800000,
+        "hargaDisplay": "Rp800.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450276",
+            "nama": "M Saeful",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.77124,
+          -3.00403
+        ]
+      },
+      "properties": {
+        "id": "kost-095",
+        "namaKost": "Kost Martinus",
+        "alamat": "Jl. Bungaran 5, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30111",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.00403,
+        "longitude": 104.77124,
+        "jumlahKamar": 6,
+        "tipeKost": "Campuran",
+        "hargaMin": 1000000,
+        "hargaMax": 1000000,
+        "hargaDisplay": "Rp1.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450078",
+            "nama": "Dimas Prasetyo",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.752475,
+          -2.963297
+        ]
+      },
+      "properties": {
+        "id": "kost-096",
+        "namaKost": "Kost Mawar",
+        "alamat": "Jl. Madang Lrg. Makmur V No.93, RT.21/RW.07, Sekip Jaya, Kec. Kemuning, Kota Palembang, Sumatera Selatan 30114",
+        "kecamatan": "Kemuning",
+        "latitude": -2.963297,
+        "longitude": 104.752475,
+        "jumlahKamar": 5,
+        "tipeKost": "Campuran",
+        "hargaMin": 800000,
+        "hargaMax": 800000,
+        "hargaDisplay": "Rp800.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450055",
+            "nama": "Louis Intan Rizkyka",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.727957,
+          -2.994574
+        ]
+      },
+      "properties": {
+        "id": "kost-097",
+        "namaKost": "Kost Mitra",
+        "alamat": "Lrg. Hasan As, Jl. Srijaya Negara No.2411A, Bukit Lama, Kec. Ilir Bar. I, Kota Palembang, Sumatera Selatan 30128",
+        "kecamatan": "Ilir Barat I",
+        "latitude": -2.994574,
+        "longitude": 104.727957,
+        "jumlahKamar": 8,
+        "tipeKost": "Campuran",
+        "hargaMin": 850000,
+        "hargaMax": 850000,
+        "hargaDisplay": "Rp850.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450067",
+            "nama": "Muhamad Zaki Ramadhan",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.773895,
+          -3.002371
+        ]
+      },
+      "properties": {
+        "id": "kost-098",
+        "namaKost": "Kost Mutia",
+        "alamat": "XQXF+2GH, Jl. Harapan, Silaberanti, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30252",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.002371,
+        "longitude": 104.773895,
+        "jumlahKamar": 10,
+        "tipeKost": "Campuran",
+        "hargaMin": 670000,
+        "hargaMax": 670000,
+        "hargaDisplay": "Rp670.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450052",
+            "nama": "Dwi Indah Ramadhani",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.775818,
+          -3.006435
+        ]
+      },
+      "properties": {
+        "id": "kost-099",
+        "namaKost": "Kost Nabila",
+        "alamat": "Komp. Jaka Permai, Jl. Gub H Bastari No.8 BLOK J, 8 Ulu, Kecamatan Jakabaring, Kota Palembang, Sumatera Selatan 30267",
+        "kecamatan": "Jakabaring",
+        "latitude": -3.006435,
+        "longitude": 104.775818,
+        "jumlahKamar": 6,
+        "tipeKost": "Putri",
+        "hargaMin": 1000000,
+        "hargaMax": 1000000,
+        "hargaDisplay": "Rp1.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450007",
+            "nama": "Nur Asti Pavita",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.730502,
+          -3.005711
+        ]
+      },
+      "properties": {
+        "id": "kost-100",
+        "namaKost": "Kost Nazili",
+        "alamat": "Lrg. Lb. Keranji, Bukit Lama, Kec. Ilir Bar. I, Kota Palembang, Sumatera Selatan 30136",
+        "kecamatan": "Ilir Barat I",
+        "latitude": -3.005711,
+        "longitude": 104.730502,
+        "jumlahKamar": 18,
+        "tipeKost": "Putri",
+        "hargaMin": 1200000,
+        "hargaMax": 1200000,
+        "hargaDisplay": "Rp1.200.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450114",
+            "nama": "Akram Nouval Anaz",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.7332,
+          -2.9781
+        ]
+      },
+      "properties": {
+        "id": "kost-101",
+        "namaKost": "Kost Neva",
+        "alamat": "Jl. Kikim Blok T5, Demang Lebar Daun, Kec. Ilir Bar. I, Kota Palembang, Sumatera Selatan 30137",
+        "kecamatan": "Ilir Barat I",
+        "latitude": -2.9781,
+        "longitude": 104.7332,
+        "jumlahKamar": 10,
+        "tipeKost": "Campuran",
+        "hargaMin": 850000,
+        "hargaMax": 850000,
+        "hargaDisplay": "Rp850.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450063",
+            "nama": "Muhammad Fahri Utama",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.778328,
+          -2.999513
+        ]
+      },
+      "properties": {
+        "id": "kost-102",
+        "namaKost": "Kost Nilhawati",
+        "alamat": "Silaberanti Lrg Flamboyant",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -2.999513,
+        "longitude": 104.778328,
+        "jumlahKamar": 7,
+        "tipeKost": "Putri",
+        "hargaMin": 900000,
+        "hargaMax": 900000,
+        "hargaDisplay": "Rp900.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450266",
+            "nama": "Siti Monalisa",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.786346,
+          -3.03077
+        ]
+      },
+      "properties": {
+        "id": "kost-103",
+        "namaKost": "Kost Nusantara",
+        "alamat": "Jl. Perumahan Taman Ogan Permai, Jl. Perjuangan I, Sungai Kedukan, Kec. Rambutan, Kab. Banyuasin, Sumatera Selatan 30267",
+        "kecamatan": "Rambutan (Banyuasin)",
+        "latitude": -3.03077,
+        "longitude": 104.786346,
+        "jumlahKamar": 9,
+        "tipeKost": "Campuran",
+        "hargaMin": 1000000,
+        "hargaMax": 1500000,
+        "hargaDisplay": "Rp1.000.000 – Rp1.500.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450004",
+            "nama": "Ryu Umam Mubarok",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.774743,
+          -2.991437
+        ]
+      },
+      "properties": {
+        "id": "kost-104",
+        "namaKost": "Kost Om Bakar",
+        "alamat": "2Q5G+C2G, Jl. Batu Dua, 13 Ulu, Kec. Seberang Ulu II, Kota Palembang, Sumatera Selatan 30118",
+        "kecamatan": "Seberang Ulu II",
+        "latitude": -2.991437,
+        "longitude": 104.774743,
+        "jumlahKamar": 8,
+        "tipeKost": "Campuran",
+        "hargaMin": 1000000,
+        "hargaMax": 1000000,
+        "hargaDisplay": "Rp1.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450103",
+            "nama": "Popy Sapira",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.770652,
+          -3.003834
+        ]
+      },
+      "properties": {
+        "id": "kost-105",
+        "namaKost": "Kost Oni",
+        "alamat": "Jalan Bungaran V, 8 Ulu, Jakabaring, Palembang",
+        "kecamatan": "Jakabaring",
+        "latitude": -3.003834,
+        "longitude": 104.770652,
+        "jumlahKamar": 26,
+        "tipeKost": "Campuran",
+        "hargaMin": 800000,
+        "hargaMax": 800000,
+        "hargaDisplay": "Rp800.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450071",
+            "nama": "Deni Ardiansah",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.796917,
+          -2.991338
+        ]
+      },
+      "properties": {
+        "id": "kost-106",
+        "namaKost": "Kost Pak Darwin",
+        "alamat": "Lorong Iwari, Tangga Takat, Kec. Seberang Ulu II, Kota Palembang, Sumatera Selatan 30111",
+        "kecamatan": "Seberang Ulu II",
+        "latitude": -2.991338,
+        "longitude": 104.796917,
+        "jumlahKamar": 9,
+        "tipeKost": "Putri",
+        "hargaMin": 500000,
+        "hargaMax": 550000,
+        "hargaDisplay": "Rp500.000 – Rp550.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450055",
+            "nama": "Louis Intan Rizkyka",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.72707,
+          -3.007335
+        ]
+      },
+      "properties": {
+        "id": "kost-107",
+        "namaKost": "Kost Pak Naz",
+        "alamat": "Lrg.jaya.Bukit Lama, Kota Palembang, Sumatera Selatan",
+        "kecamatan": "Ilir Barat I",
+        "latitude": -3.007335,
+        "longitude": 104.72707,
+        "jumlahKamar": 10,
+        "tipeKost": "Campuran",
+        "hargaMin": 900000,
+        "hargaMax": 900000,
+        "hargaDisplay": "Rp900.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450114",
+            "nama": "Akram Nouval Anaz",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.729385,
+          -3.010043
+        ]
+      },
+      "properties": {
+        "id": "kost-108",
+        "namaKost": "Kost Panglima Kumbang",
+        "alamat": "Jl. Panglima Kumbang, Kelurahan Bukit Lama, Kecamatan Ilir Barat I, Kota Palembang",
+        "kecamatan": "Ilir Barat I",
+        "latitude": -3.010043,
+        "longitude": 104.729385,
+        "jumlahKamar": 6,
+        "tipeKost": "Putra",
+        "hargaMin": null,
+        "hargaMax": null,
+        "hargaDisplay": "Harga belum tercantum",
+        "hargaFlag": "missing",
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450228",
+            "nama": "Muhammad Naufal",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": "Harga tidak tercantum pada data survei lapangan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.728982,
+          -3.010045
+        ]
+      },
+      "properties": {
+        "id": "kost-109",
+        "namaKost": "Kost Pelangi",
+        "alamat": "Jl. Panglima Kumbang, Kelurahan Bukit Lama, Kecamatan Ilir Barat I, Kota Palembang",
+        "kecamatan": "Ilir Barat I",
+        "latitude": -3.010045,
+        "longitude": 104.728982,
+        "jumlahKamar": 10,
+        "tipeKost": "Campuran",
+        "hargaMin": null,
+        "hargaMax": null,
+        "hargaDisplay": "Harga belum tercantum",
+        "hargaFlag": "missing",
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450228",
+            "nama": "Muhammad Naufal",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": "Harga tidak tercantum pada data survei lapangan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.74473,
+          -2.996367
+        ]
+      },
+      "properties": {
+        "id": "kost-110",
+        "namaKost": "Kost Pelangi Syariah Palembang",
+        "alamat": "Jl. Makrayu kelurahan No.19, 30 Ilir, Kec. Ilir Bar. II, Kota Palembang, Sumatera Selatan 30129",
+        "kecamatan": "Ilir Barat II",
+        "latitude": -2.996367,
+        "longitude": 104.74473,
+        "jumlahKamar": 12,
+        "tipeKost": "Campuran",
+        "hargaMin": 1700000,
+        "hargaMax": 1700000,
+        "hargaDisplay": "Rp1.700.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450138",
+            "nama": "M. Ajie Saputra",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.787395,
+          -2.990156
+        ]
+      },
+      "properties": {
+        "id": "kost-111",
+        "namaKost": "Kost Pinus",
+        "alamat": "Komplek Bumi Patra Sriwijaya Lrg. Nigata blok B57, Tangga Takat, Kec. Seberang Ulu II, Kota Palembang, Sumatera Selatan 30111",
+        "kecamatan": "Seberang Ulu II",
+        "latitude": -2.990156,
+        "longitude": 104.787395,
+        "jumlahKamar": 19,
+        "tipeKost": "Putri",
+        "hargaMin": 850000,
+        "hargaMax": 850000,
+        "hargaDisplay": "Rp850.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450053",
+            "nama": "Rahma Putri",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.788333,
+          -2.989759
+        ]
+      },
+      "properties": {
+        "id": "kost-112",
+        "namaKost": "Kost Pondok Putri Nabila",
+        "alamat": "Jl. Jenderal Ahmad Yani, Tangga Takat, Kec. Seberang Ulu II, Kota Palembang, Sumatera Selatan 30111",
+        "kecamatan": "Seberang Ulu II",
+        "latitude": -2.989759,
+        "longitude": 104.788333,
+        "jumlahKamar": 8,
+        "tipeKost": "Putri",
+        "hargaMin": 1800000,
+        "hargaMax": 1800000,
+        "hargaDisplay": "Rp1.800.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450012",
+            "nama": "Junita Indriani",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.773355,
+          -3.001928
+        ]
+      },
+      "properties": {
+        "id": "kost-113",
+        "namaKost": "Kost PSE",
+        "alamat": "Jl. Harapan 8 ulu, Silaberanti, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.001928,
+        "longitude": 104.773355,
+        "jumlahKamar": 8,
+        "tipeKost": "Campuran",
+        "hargaMin": 900000,
+        "hargaMax": 900000,
+        "hargaDisplay": "Rp900.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450034",
+            "nama": "Rizqyananda Iqlima Fitriani",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.771066,
+          -3.004747
+        ]
+      },
+      "properties": {
+        "id": "kost-114",
+        "namaKost": "Kost Putri Bu Lastari",
+        "alamat": "Jalan Bungaran 5A, 8 Ulu, Jakabaring, Palembang",
+        "kecamatan": "Jakabaring",
+        "latitude": -3.004747,
+        "longitude": 104.771066,
+        "jumlahKamar": 4,
+        "tipeKost": "Putri",
+        "hargaMin": 750000,
+        "hargaMax": 750000,
+        "hargaDisplay": "Rp750.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450071",
+            "nama": "Deni Ardiansah",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.782887,
+          -2.999622
+        ]
+      },
+      "properties": {
+        "id": "kost-115",
+        "namaKost": "Kost Rara",
+        "alamat": "Jalan Banten 4",
+        "kecamatan": "Seberang Ulu II",
+        "latitude": -2.999622,
+        "longitude": 104.782887,
+        "jumlahKamar": 32,
+        "tipeKost": "Campuran",
+        "hargaMin": 900000,
+        "hargaMax": 900000,
+        "hargaDisplay": "Rp900.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450274",
+            "nama": "Muhammad Adli Giffari",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.779503,
+          -3.037703
+        ]
+      },
+      "properties": {
+        "id": "kost-116",
+        "namaKost": "Kost Reni",
+        "alamat": "XQ6H+WRQ, Jl. Pangeran Ratu, 15 Ulu, Kec. Pemulutan, Kota Palembang, Sumatera Selatan 30967",
+        "kecamatan": "Pemulutan (Ogan Ilir)",
+        "latitude": -3.037703,
+        "longitude": 104.779503,
+        "jumlahKamar": 9,
+        "tipeKost": "Campuran",
+        "hargaMin": 900000,
+        "hargaMax": 1000000,
+        "hargaDisplay": "Rp900.000 – Rp1.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang",
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450155",
+            "nama": "M Dzulfikri Alifajri",
+            "kelas": "Kelas Siang"
+          },
+          {
+            "nim": "23051450163",
+            "nama": "Awang Pramana Okta Rio",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 2,
+        "catatanData": "Digabung dari 2 entri survei identik (Kelas Siang & Kelas Pagi)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.779928,
+          -3.03714
+        ]
+      },
+      "properties": {
+        "id": "kost-117",
+        "namaKost": "Kost Reni 2",
+        "alamat": "XQ6H+WRQ, Jl. Pangeran Ratu, 15 Ulu, Kec. Pemulutan, Kota Palembang, Sumatera Selatan 30967",
+        "kecamatan": "Pemulutan (Ogan Ilir)",
+        "latitude": -3.03714,
+        "longitude": 104.779928,
+        "jumlahKamar": 6,
+        "tipeKost": "Campuran",
+        "hargaMin": 1000000,
+        "hargaMax": 1000000,
+        "hargaDisplay": "Rp1.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450163",
+            "nama": "Awang Pramana Okta Rio",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.782687,
+          -3.00013
+        ]
+      },
+      "properties": {
+        "id": "kost-118",
+        "namaKost": "Kost Rere",
+        "alamat": "Jalan Banten 4",
+        "kecamatan": "Seberang Ulu II",
+        "latitude": -3.00013,
+        "longitude": 104.782687,
+        "jumlahKamar": 28,
+        "tipeKost": "Campuran",
+        "hargaMin": 900000,
+        "hargaMax": 900000,
+        "hargaDisplay": "Rp900.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450274",
+            "nama": "Muhammad Adli Giffari",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.768613,
+          -3.012392
+        ]
+      },
+      "properties": {
+        "id": "kost-119",
+        "namaKost": "Kost Rizki",
+        "alamat": "Dekat Goso'an Cakep (Laundry), Jl. Panca Usaha No. 2142 RT.59/10 Kel. 5 Ulu Kec. Seberang Ulu 1 (Sebelum SMPN 44/dekat RSUD Palembang Bari, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30254",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.012392,
+        "longitude": 104.768613,
+        "jumlahKamar": 5,
+        "tipeKost": "Putri",
+        "hargaMin": 750000,
+        "hargaMax": 850000,
+        "hargaDisplay": "Rp750.000 – Rp850.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang",
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450052",
+            "nama": "Dwi Indah Ramadhani",
+            "kelas": "Kelas Siang"
+          },
+          {
+            "nim": "23041450087",
+            "nama": "Rizki Faruli",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 2,
+        "catatanData": "Digabung dari 2 entri survei identik (Kelas Siang & Kelas Pagi)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.72541,
+          -2.99228
+        ]
+      },
+      "properties": {
+        "id": "kost-120",
+        "namaKost": "Kost Sheva",
+        "alamat": "Bukit Baru, Kec. Ilir Bar. I, Kota Palembang, Sumatera Selatan 30153",
+        "kecamatan": "Ilir Barat I",
+        "latitude": -2.99228,
+        "longitude": 104.72541,
+        "jumlahKamar": 20,
+        "tipeKost": "Campuran",
+        "hargaMin": 1400000,
+        "hargaMax": 1400000,
+        "hargaDisplay": "Rp1.400.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450063",
+            "nama": "Muhammad Fahri Utama",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.721142,
+          -2.985205
+        ]
+      },
+      "properties": {
+        "id": "kost-121",
+        "namaKost": "Kost Sheva",
+        "alamat": "Bukit Baru, Ilir Barat I, Palembang",
+        "kecamatan": "Ilir Barat I",
+        "latitude": -2.985205,
+        "longitude": 104.721142,
+        "jumlahKamar": 8,
+        "tipeKost": "Campuran",
+        "hargaMin": 500000,
+        "hargaMax": 500000,
+        "hargaDisplay": "Rp500.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450225",
+            "nama": "M. Abdi Nugroho",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.767118,
+          -3.013447
+        ]
+      },
+      "properties": {
+        "id": "kost-122",
+        "namaKost": "Kost Sukau",
+        "alamat": "Jl. Panca Usaha, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30251",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.013447,
+        "longitude": 104.767118,
+        "jumlahKamar": 7,
+        "tipeKost": "Campuran",
+        "hargaMin": 800000,
+        "hargaMax": 830000,
+        "hargaDisplay": "Rp800.000 – Rp830.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang",
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450143",
+            "nama": "M. Rizki Asshidiqie",
+            "kelas": "Kelas Siang"
+          },
+          {
+            "nim": "23041450107",
+            "nama": "Bunga Robi'ah Al-adawiyah",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 2,
+        "catatanData": "Digabung dari 2 entri survei identik (Kelas Siang & Kelas Pagi)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.763374,
+          -3.006731
+        ]
+      },
+      "properties": {
+        "id": "kost-123",
+        "namaKost": "Kost Tiga Saudara",
+        "alamat": "Jl. KH Wahid Hasyim Jl. Panca Usaha, RT.54/RW.14, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30254",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.006731,
+        "longitude": 104.763374,
+        "jumlahKamar": 6,
+        "tipeKost": "Putri",
+        "hargaMin": 1200000,
+        "hargaMax": 1200000,
+        "hargaDisplay": "Rp1.200.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450050",
+            "nama": "Azzahra Dwi Putri Widari",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.768528,
+          -3.011656
+        ]
+      },
+      "properties": {
+        "id": "kost-124",
+        "namaKost": "Kost Tige Behadeng",
+        "alamat": "Jl. Panca Usaha, Lrg. Usaha I, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30267",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.011656,
+        "longitude": 104.768528,
+        "jumlahKamar": 10,
+        "tipeKost": "Campuran",
+        "hargaMin": 800000,
+        "hargaMax": 1000000,
+        "hargaDisplay": "Rp800.000 – Rp1.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang",
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450138",
+            "nama": "M. Ajie Saputra",
+            "kelas": "Kelas Siang"
+          },
+          {
+            "nim": "23041450117",
+            "nama": "Alda Dwi Agustina",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 2,
+        "catatanData": "Digabung dari 2 entri survei identik (Kelas Siang & Kelas Pagi)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.775076,
+          -3.020505
+        ]
+      },
+      "properties": {
+        "id": "kost-125",
+        "namaKost": "Kost Trie Hardalema",
+        "alamat": "Jl. Pangeran Ratu gang lorong lorong Mahoni Rt 31 Rw.9,SEBERANG ULU I, KOTA PALEMBANG, SUMATERA SELATAN, ID 30257",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.020505,
+        "longitude": 104.775076,
+        "jumlahKamar": 18,
+        "tipeKost": "Campuran",
+        "hargaMin": 750000,
+        "hargaMax": 850000,
+        "hargaDisplay": "Rp750.000 – Rp850.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450144",
+            "nama": "Dimas Agung Subayu",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.755341,
+          -2.990824
+        ]
+      },
+      "properties": {
+        "id": "kost-126",
+        "namaKost": "Kost Vitria",
+        "alamat": "Jl. Merdeka No.791 A, Talang Semut, Kec. Bukit Kecil",
+        "kecamatan": "Bukit Kecil",
+        "latitude": -2.990824,
+        "longitude": 104.755341,
+        "jumlahKamar": 11,
+        "tipeKost": "Putri",
+        "hargaMin": 750000,
+        "hargaMax": 750000,
+        "hargaDisplay": "Rp750.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450010",
+            "nama": "Muhammad Arifin",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.716267,
+          -2.9227
+        ]
+      },
+      "properties": {
+        "id": "kost-127",
+        "namaKost": "Kost Wangi",
+        "alamat": "3PG9+WG8, Kebun Bunga, Kec. Sukarami, Kota Palembang, Sumatera Selatan 30961",
+        "kecamatan": "Sukarami",
+        "latitude": -2.9227,
+        "longitude": 104.716267,
+        "jumlahKamar": 7,
+        "tipeKost": "Campuran",
+        "hargaMin": 1000000,
+        "hargaMax": 1000000,
+        "hargaDisplay": "Rp1.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450041",
+            "nama": "Estiyani",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.749962,
+          -2.981055
+        ]
+      },
+      "properties": {
+        "id": "kost-128",
+        "namaKost": "Kost Wiona",
+        "alamat": "Jl. Letnan Jaimas Lr. Bambu Kuning No.1083, RT.16/RW.05, 24 Ilir, Kec. Bukit Kecil",
+        "kecamatan": "Bukit Kecil",
+        "latitude": -2.981055,
+        "longitude": 104.749962,
+        "jumlahKamar": 8,
+        "tipeKost": "Campuran",
+        "hargaMin": 1250000,
+        "hargaMax": 1250000,
+        "hargaDisplay": "Rp1.250.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450010",
+            "nama": "Muhammad Arifin",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.781677,
+          -3.000779
+        ]
+      },
+      "properties": {
+        "id": "kost-129",
+        "namaKost": "Kost Yenz",
+        "alamat": "Jl. Banten II No.107b, RT.2 rw1, 16 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30119",
+        "kecamatan": "Seberang Ulu II",
+        "latitude": -3.000779,
+        "longitude": 104.781677,
+        "jumlahKamar": 16,
+        "tipeKost": "Campuran",
+        "hargaMin": 625000,
+        "hargaMax": 625000,
+        "hargaDisplay": "Rp625.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450073",
+            "nama": "Khalista Azzahra Pratamia",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.771796,
+          -3.007972
+        ]
+      },
+      "properties": {
+        "id": "kost-130",
+        "namaKost": "Kost Zen",
+        "alamat": "Lrg. Tembesu No.5, RT.12/RW.3, 8 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30252",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.007972,
+        "longitude": 104.771796,
+        "jumlahKamar": 10,
+        "tipeKost": "Campuran",
+        "hargaMin": 1000000,
+        "hargaMax": 1000000,
+        "hargaDisplay": "Rp1.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450141",
+            "nama": "Eriel Budiman",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.752314,
+          -2.95718
+        ]
+      },
+      "properties": {
+        "id": "kost-131",
+        "namaKost": "Kost Zuleyka",
+        "alamat": "Jl. Torpedo No.9A, 20 Ilir D II, Kec. Kemuning, Kota Palembang, Sumatera Selatan 30164",
+        "kecamatan": "Kemuning",
+        "latitude": -2.95718,
+        "longitude": 104.752314,
+        "jumlahKamar": 10,
+        "tipeKost": "Campuran",
+        "hargaMin": 1500000,
+        "hargaMax": 1500000,
+        "hargaDisplay": "Rp1.500.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450143",
+            "nama": "M. Rizki Asshidiqie",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.76485,
+          -3.007257
+        ]
+      },
+      "properties": {
+        "id": "kost-132",
+        "namaKost": "Kostanisa",
+        "alamat": "Jl. Panca Usaha No.2489, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30254",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.007257,
+        "longitude": 104.76485,
+        "jumlahKamar": 10,
+        "tipeKost": "Putri",
+        "hargaMin": 1200000,
+        "hargaMax": 1200000,
+        "hargaDisplay": "Rp1.200.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang",
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450129",
+            "nama": "Dalvin Arya Danu",
+            "kelas": "Kelas Siang"
+          },
+          {
+            "nim": "23041450126",
+            "nama": "Adib Muhammad Maros",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 2,
+        "catatanData": "Digabung dari 2 entri survei identik (Kelas Siang & Kelas Pagi)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.764847,
+          -3.009798
+        ]
+      },
+      "properties": {
+        "id": "kost-133",
+        "namaKost": "Kostanisa 2.0",
+        "alamat": "Jl. Panca Usaha No.2334, 5 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30254",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.009798,
+        "longitude": 104.764847,
+        "jumlahKamar": 23,
+        "tipeKost": "Putri",
+        "hargaMin": 1300000,
+        "hargaMax": 1300000,
+        "hargaDisplay": "Rp1.300.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450107",
+            "nama": "Bunga Robi'ah Al-adawiyah",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.775687,
+          -3.006372
+        ]
+      },
+      "properties": {
+        "id": "kost-134",
+        "namaKost": "Lala Kost",
+        "alamat": "Komplek jaka permai, Jl. Gub H Bastari Jl. Jakabaring Blok J 2, 8 Ulu, Kecamatan Seberang Ulu I",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.006372,
+        "longitude": 104.775687,
+        "jumlahKamar": 10,
+        "tipeKost": "Campuran",
+        "hargaMin": 1000000,
+        "hargaMax": 1000000,
+        "hargaDisplay": "Rp1.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450214",
+            "nama": "Triamita Meiliana",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.772884,
+          -3.007209
+        ]
+      },
+      "properties": {
+        "id": "kost-135",
+        "namaKost": "Leon Kost",
+        "alamat": "Lrg. Tembesu, 8 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30267",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.007209,
+        "longitude": 104.772884,
+        "jumlahKamar": 26,
+        "tipeKost": "Campuran",
+        "hargaMin": 1000000,
+        "hargaMax": 1000000,
+        "hargaDisplay": "Rp1.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450061",
+            "nama": "M. Fahmi Abdillah",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.75684,
+          -2.97512
+        ]
+      },
+      "properties": {
+        "id": "kost-136",
+        "namaKost": "Living Kost",
+        "alamat": "Jl. Jend. Sudirman No.1085, RT.20/RW.07, Sungai Pangeran, Kec. Ilir Tim. I, Kota Palembang, Sumatera Selatan 30121",
+        "kecamatan": "Ilir Timur I",
+        "latitude": -2.97512,
+        "longitude": 104.75684,
+        "jumlahKamar": 18,
+        "tipeKost": "Campuran",
+        "hargaMin": 900000,
+        "hargaMax": 900000,
+        "hargaDisplay": "Rp900.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450063",
+            "nama": "Muhammad Fahri Utama",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.776073,
+          -3.006732
+        ]
+      },
+      "properties": {
+        "id": "kost-137",
+        "namaKost": "Nabila Kost",
+        "alamat": "Komplek Jaka Permai Blok H2",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.006732,
+        "longitude": 104.776073,
+        "jumlahKamar": 10,
+        "tipeKost": "Putri",
+        "hargaMin": 1000000,
+        "hargaMax": 1000000,
+        "hargaDisplay": "Rp1.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450026",
+            "nama": "Azkia",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.772132,
+          -3.00663
+        ]
+      },
+      "properties": {
+        "id": "kost-138",
+        "namaKost": "Nakawali Kost",
+        "alamat": "Jl. Gub H Bastari, 8 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30267",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.00663,
+        "longitude": 104.772132,
+        "jumlahKamar": 25,
+        "tipeKost": "Putri",
+        "hargaMin": 1000000,
+        "hargaMax": 1200000,
+        "hargaDisplay": "Rp1.000.000 – Rp1.200.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang",
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450007",
+            "nama": "Nur Asti Pavita",
+            "kelas": "Kelas Siang"
+          },
+          {
+            "nim": "23041450158",
+            "nama": "Aulia Berliana Shanti",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 2,
+        "catatanData": "Digabung dari 2 entri survei identik (Kelas Siang & Kelas Pagi)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.737993,
+          -2.942451
+        ]
+      },
+      "properties": {
+        "id": "kost-139",
+        "namaKost": "Panglima Kost",
+        "alamat": "Jl. Sukabangun 1 No.160A, Suka Bangun, Kec. Sukarami, Kota Palembang, Sumatera Selatan 30961",
+        "kecamatan": "Sukarami",
+        "latitude": -2.942451,
+        "longitude": 104.737993,
+        "jumlahKamar": 20,
+        "tipeKost": "Putri",
+        "hargaMin": 750000,
+        "hargaMax": 750000,
+        "hargaDisplay": "Rp750.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450085",
+            "nama": "M. Luqman Al Fauzan",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.722818,
+          -2.986969
+        ]
+      },
+      "properties": {
+        "id": "kost-140",
+        "namaKost": "Pelita Kost",
+        "alamat": "Jl. Parameswara, Bukit Baru, Kec. Ilir Barat. I, Kota Palembang, Sumatera Selatan 30138",
+        "kecamatan": "Ilir Barat I",
+        "latitude": -2.986969,
+        "longitude": 104.722818,
+        "jumlahKamar": 15,
+        "tipeKost": "Putri",
+        "hargaMin": 1500000,
+        "hargaMax": 1500000,
+        "hargaDisplay": "Rp1.500.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450234",
+            "nama": "Hanif Arrizky",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.780912,
+          -3.022688
+        ]
+      },
+      "properties": {
+        "id": "kost-141",
+        "namaKost": "Permata Kost",
+        "alamat": "Komp. Taman Ogan Permai, Jl. BP Peliung I, 15 Ulu, Kec. Seberang Ulu I, Kota Palembang",
+        "kecamatan": "Rambutan (Banyuasin)",
+        "latitude": -3.022688,
+        "longitude": 104.780912,
+        "jumlahKamar": 10,
+        "tipeKost": "Campuran",
+        "hargaMin": 1200000,
+        "hargaMax": 1200000,
+        "hargaDisplay": "Rp1.200.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450068",
+            "nama": "Fadly Rachmandani",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.736692,
+          -2.978674
+        ]
+      },
+      "properties": {
+        "id": "kost-142",
+        "namaKost": "Raja Kost Puncak Sekuning",
+        "alamat": "Jl. Puncak Sekuning, Lrg.Swadaya No.2c, Lorok Pakjo, Kec. Ilir Bar. I, Kota Palembang, Sumatera Selatan 30100",
+        "kecamatan": "Ilir Barat I",
+        "latitude": -2.978674,
+        "longitude": 104.736692,
+        "jumlahKamar": 10,
+        "tipeKost": "Putri",
+        "hargaMin": 1200000,
+        "hargaMax": 1200000,
+        "hargaDisplay": "Rp1.200.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450061",
+            "nama": "M. Fahmi Abdillah",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.780812,
+          -3.022687
+        ]
+      },
+      "properties": {
+        "id": "kost-143",
+        "namaKost": "RD Kost",
+        "alamat": "Komp. Taman Ogan Permai, Jl. BP Peliung I No. 13 Blok A13, 15 Ulu, Kec. Seberang Ulu I, Kota Palembang",
+        "kecamatan": "Rambutan (Banyuasin)",
+        "latitude": -3.022687,
+        "longitude": 104.780812,
+        "jumlahKamar": 15,
+        "tipeKost": "Campuran",
+        "hargaMin": 1300000,
+        "hargaMax": 1300000,
+        "hargaDisplay": "Rp1.300.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450068",
+            "nama": "Fadly Rachmandani",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.771671,
+          -3.007485
+        ]
+      },
+      "properties": {
+        "id": "kost-144",
+        "namaKost": "Ria Kost",
+        "alamat": "Lrg. Tembesu, 8 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30267",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.007485,
+        "longitude": 104.771671,
+        "jumlahKamar": 6,
+        "tipeKost": "Putri",
+        "hargaMin": 900000,
+        "hargaMax": 1100000,
+        "hargaDisplay": "Rp900.000 – Rp1.100.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450141",
+            "nama": "Eriel Budiman",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.721849,
+          -2.962536
+        ]
+      },
+      "properties": {
+        "id": "kost-145",
+        "namaKost": "Rian Kos",
+        "alamat": "Jl. Inspektur Marzuki No.1962, RT.1/RW.8, Siring Agung, Kec. Ilir Bar. I, Kota Palembang, Sumatera Selatan 30138",
+        "kecamatan": "Ilir Barat I",
+        "latitude": -2.962536,
+        "longitude": 104.721849,
+        "jumlahKamar": 25,
+        "tipeKost": "Campuran",
+        "hargaMin": 850000,
+        "hargaMax": 850000,
+        "hargaDisplay": "Rp850.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450187",
+            "nama": "M Ezra Hilmidin Kafa",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.775837,
+          -3.006264
+        ]
+      },
+      "properties": {
+        "id": "kost-146",
+        "namaKost": "RR Kost",
+        "alamat": "Jl. Gub H Bastari Jl. Jakabaring No.blok Komplek jaka permai, 8 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30255",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.006264,
+        "longitude": 104.775837,
+        "jumlahKamar": 20,
+        "tipeKost": "Campuran",
+        "hargaMin": 2000000,
+        "hargaMax": 2000000,
+        "hargaDisplay": "Rp2.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450026",
+            "nama": "Azkia",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.805209,
+          -3.0002
+        ]
+      },
+      "properties": {
+        "id": "kost-147",
+        "namaKost": "Rumah Putra",
+        "alamat": "Lorong Sri Raya 5 No.29, RT.42/RW.15, Plaju Ulu, Kec. Plaju, Kota Palembang, Sumatera Selatan 30266",
+        "kecamatan": "Plaju",
+        "latitude": -3.0002,
+        "longitude": 104.805209,
+        "jumlahKamar": 3,
+        "tipeKost": "Putri",
+        "hargaMin": 700000,
+        "hargaMax": 700000,
+        "hargaDisplay": "Rp700.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450121",
+            "nama": "Aishwarya Rai",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.775994,
+          -3.006657
+        ]
+      },
+      "properties": {
+        "id": "kost-148",
+        "namaKost": "Sinar Kost",
+        "alamat": "Komplek Jaka Permai Blok H2",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.006657,
+        "longitude": 104.775994,
+        "jumlahKamar": 10,
+        "tipeKost": "Putri",
+        "hargaMin": 1000000,
+        "hargaMax": 1000000,
+        "hargaDisplay": "Rp1.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450214",
+            "nama": "Triamita Meiliana",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.776311,
+          -3.00676
+        ]
+      },
+      "properties": {
+        "id": "kost-149",
+        "namaKost": "Sinar Kost 2",
+        "alamat": "Komplek Jaka Permai Blok K7",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.00676,
+        "longitude": 104.776311,
+        "jumlahKamar": 15,
+        "tipeKost": "Putri",
+        "hargaMin": 1000000,
+        "hargaMax": 1000000,
+        "hargaDisplay": "Rp1.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450027",
+            "nama": "Fadillah Rahma Putri Rizal",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.772075,
+          -3.006746
+        ]
+      },
+      "properties": {
+        "id": "kost-150",
+        "namaKost": "Sister Kost",
+        "alamat": "Jl. Gub H Bastari, 8 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan 30267",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.006746,
+        "longitude": 104.772075,
+        "jumlahKamar": 33,
+        "tipeKost": "Putri",
+        "hargaMin": 1000000,
+        "hargaMax": 1000000,
+        "hargaDisplay": "Rp1.000.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang",
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23021450009",
+            "nama": "Nabila Athiyyah Ramadhani",
+            "kelas": "Kelas Siang"
+          },
+          {
+            "nim": "23041450157",
+            "nama": "Aulia Berliana Shanti",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 2,
+        "catatanData": "Digabung dari 2 entri survei identik (Kelas Siang & Kelas Pagi)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.767552,
+          -3.003648
+        ]
+      },
+      "properties": {
+        "id": "kost-151",
+        "namaKost": "Yogi Kost",
+        "alamat": "Jl. Bungaran, Kel. 7 Ulu, Kec. Seberang Ulu I, Kota Palembang, Sumatera Selatan",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.003648,
+        "longitude": 104.767552,
+        "jumlahKamar": 12,
+        "tipeKost": "Campuran",
+        "hargaMin": 900000,
+        "hargaMax": 1100000,
+        "hargaDisplay": "Rp900.000 – Rp1.100.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450189",
+            "nama": "Muhammad Arif Marwandi",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.771564,
+          -2.992444
+        ]
+      },
+      "properties": {
+        "id": "kost-152",
+        "namaKost": "Yunani Kost",
+        "alamat": "2Q4F+XM6, Lorong Kebun, 13 Ulu, Kec. Seberang Ulu II, Kota Palembang, Sumatera Selatan 30116",
+        "kecamatan": "Seberang Ulu II",
+        "latitude": -2.992444,
+        "longitude": 104.771564,
+        "jumlahKamar": 8,
+        "tipeKost": "Putri",
+        "hargaMin": 900000,
+        "hargaMax": 900000,
+        "hargaDisplay": "Rp900.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450103",
+            "nama": "Popy Sapira",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.769397,
+          -3.006634
+        ]
+      },
+      "properties": {
+        "id": "kost-153",
+        "namaKost": "Ziezie Sultan Kost",
+        "alamat": "8 Ulu, Kecamatan Seberang Ulu I, Kota Palembang, Sumatera Selatan",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.006634,
+        "longitude": 104.769397,
+        "jumlahKamar": 12,
+        "tipeKost": "Putri",
+        "hargaMin": 840000,
+        "hargaMax": 840000,
+        "hargaDisplay": "Rp840.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Pagi"
+        ],
+        "pendata": [
+          {
+            "nim": "23041450117",
+            "nama": "Alda Dwi Agustina",
+            "kelas": "Kelas Pagi"
+          }
+        ],
+        "mergedFrom": 1,
+        "catatanData": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.766278,
+          -3.005034
+        ]
+      },
+      "properties": {
+        "id": "kost-154",
+        "namaKost": "Zuya Kost Putri",
+        "alamat": "Jl. Bungaran, Kel. 5 Ulu, Kec. Seberang Ulu I, Kota Palembang, Sumatera Selatan",
+        "kecamatan": "Seberang Ulu I",
+        "latitude": -3.005034,
+        "longitude": 104.766278,
+        "jumlahKamar": 10,
+        "tipeKost": "Putri",
+        "hargaMin": 750000,
+        "hargaMax": 900000,
+        "hargaDisplay": "Rp750.000 – Rp900.000/bln",
+        "hargaFlag": null,
+        "sumberKelas": [
+          "Kelas Siang"
+        ],
+        "pendata": [
+          {
+            "nim": "23051450189",
+            "nama": "Muhammad Arif Marwandi",
+            "kelas": "Kelas Siang"
+          },
+          {
+            "nim": "23041450129",
+            "nama": "Dalvin Arya Danu",
+            "kelas": "Kelas Siang"
+          }
+        ],
+        "mergedFrom": 2,
+        "catatanData": "Digabung dari 2 entri survei identik (Kelas Siang)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "totalRawRows": 170,
+  "rawSiangRows": 93,
+  "rawPagiRows": 77,
+  "skippedEmptyRows": 1,
+  "duplicatesRemoved": 16,
+  "duplicateGroupsMerged": 15,
+  "totalUniqueKost": 154,
+  "totalKamar": 1995,
+  "totalContributors": 61,
+  "tipeCounts": {
+    "Campuran": 95,
+    "Putri": 55,
+    "Putra": 4
+  },
+  "hargaStats": {
+    "min": 500000,
+    "max": 3000000,
+    "avg": 1000191,
+    "median": 925000,
+    "missingCount": 2,
+    "correctedOutliers": 1
+  },
+  "priceBrackets": [
+    {
+      "label": "< Rp800 rb",
+      "count": 35
+    },
+    {
+      "label": "Rp800 rb – Rp1 jt",
+      "count": 78
+    },
+    {
+      "label": "Rp1 jt – Rp1,5 jt",
+      "count": 31
+    },
+    {
+      "label": "> Rp1,5 jt",
+      "count": 8
+    },
+    {
+      "label": "Belum tercantum",
+      "count": 2
+    }
+  ],
+  "kecamatanRanked": [
+    {
+      "nama": "Seberang Ulu I",
+      "count": 74
+    },
+    {
+      "nama": "Ilir Barat I",
+      "count": 22
+    },
+    {
+      "nama": "Seberang Ulu II",
+      "count": 20
+    },
+    {
+      "nama": "Rambutan (Banyuasin)",
+      "count": 12
+    },
+    {
+      "nama": "Sukarami",
+      "count": 9
+    },
+    {
+      "nama": "Jakabaring",
+      "count": 4
+    },
+    {
+      "nama": "Plaju",
+      "count": 3
+    },
+    {
+      "nama": "Bukit Kecil",
+      "count": 3
+    },
+    {
+      "nama": "Pemulutan (Ogan Ilir)",
+      "count": 3
+    },
+    {
+      "nama": "Kemuning",
+      "count": 2
+    },
+    {
+      "nama": "Ilir Barat II",
+      "count": 1
+    },
+    {
+      "nama": "Ilir Timur I",
+      "count": 1
+    }
+  ],
+  "cleaningAudit": {
+    "coordFormatNormalized": 170,
+    "missingMinusFixed": 1,
+    "zoomSuffixFixed": 1,
+    "mergeLog": [
+      {
+        "key": "kost-jeni",
+        "namaKost": "Kost Jeni",
+        "mergedRows": 2,
+        "detail": "Kost Jeni (1,1 m apart, Jl. Panca Usaha)"
+      },
+      {
+        "key": "kost-barokah-3",
+        "namaKost": "Kost Barokah 3",
+        "mergedRows": 2,
+        "detail": "Kost Barokah 3 (2,0 m apart, Jaka Permai Blok C No.10)"
+      },
+      {
+        "key": "kostanisa",
+        "namaKost": "Kostanisa",
+        "mergedRows": 2,
+        "detail": "Kostanisa / Kos Anisa (2,4 m apart, Jl. Panca Usaha No.2489)"
+      },
+      {
+        "key": "kost-fredydewi-a",
+        "namaKost": "Kost FredyDewi A",
+        "mergedRows": 3,
+        "detail": "Kost FredyDewi A (3 entri identik, Jl. Panca Usaha Lrg. Halim I, 14 kamar)"
+      },
+      {
+        "key": "kost-sukau",
+        "namaKost": "Kost Sukau",
+        "mergedRows": 2,
+        "detail": "Kost Sukau (3,9 m apart, Jl. Panca Usaha, 7 kamar)"
+      },
+      {
+        "key": "kost-rizki-5ulu",
+        "namaKost": "Kost Rizki",
+        "mergedRows": 2,
+        "detail": "Kost Rizki (4,5 m apart, Jl. Panca Usaha 5 Ulu, Putri 5 kamar)"
+      },
+      {
+        "key": "zuya-kost-putri",
+        "namaKost": "Zuya Kost Putri",
+        "mergedRows": 2,
+        "detail": "Zuya Kost Putri / ZUYA KOST (6,2 m apart, 5 Ulu)"
+      },
+      {
+        "key": "nakawali-kost",
+        "namaKost": "Nakawali Kost",
+        "mergedRows": 2,
+        "detail": "Nakawali Kost (14,7 m apart, Jl. Gub H Bastari 8 Ulu)"
+      },
+      {
+        "key": "athiera-kost",
+        "namaKost": "Athiera Kost",
+        "mergedRows": 2,
+        "detail": "Athiera Kost (29,8 m apart, Perum Taman Ogan Permai No.4)"
+      },
+      {
+        "key": "kost-fatimah",
+        "namaKost": "Kost Fatimah",
+        "mergedRows": 2,
+        "detail": "Kost Fatimah / Fatimah Kos (34,0 m apart, Lrg. Datuk Arip 15 Ulu)"
+      },
+      {
+        "key": "kost-adith",
+        "namaKost": "Kost Adith",
+        "mergedRows": 2,
+        "detail": "Kost Adith / Kost Adit (alamat identik Lrg. Usaha 2 No.2172)"
+      },
+      {
+        "key": "kontrakan-wijaya",
+        "namaKost": "Kontrakan Wijaya",
+        "mergedRows": 2,
+        "detail": "Kontrakan Wijaya (alamat identik Jl. Harapan No.32 RT.22/RW.05; pakai koordinat Pagi yang sejajar Jl. Harapan)"
+      },
+      {
+        "key": "kost-tige-behadeng",
+        "namaKost": "Kost Tige Behadeng",
+        "mergedRows": 2,
+        "detail": "Kost Tige Behadeng (nama unik sama di Lrg. Usaha I / Jl. Panca Usaha 5 Ulu)"
+      },
+      {
+        "key": "sister-kost",
+        "namaKost": "Sister Kost",
+        "mergedRows": 2,
+        "detail": "Sister Kost (koordinat Pagi typo kelebihan 1 digit \"7\", pakai koordinat Siang yang bersebelahan dengan Nakawali Kost)"
+      },
+      {
+        "key": "kost-reni",
+        "namaKost": "Kost Reni",
+        "mergedRows": 2,
+        "detail": "Kost Reni / Kos Reni (Jl. Pangeran Ratu Pemulutan; pakai koordinat Pagi karena Siang tercampur zoom URL)"
+      }
+    ]
+  }
+}

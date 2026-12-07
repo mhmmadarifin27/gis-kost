@@ -1,0 +1,218 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+@import "leaflet.markercluster/dist/MarkerCluster.css";
+@import "leaflet.markercluster/dist/MarkerCluster.Default.css";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: #f4f5f7;
+    color: #0f172a;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* FIRMS-Inspired Map Canvas */
+.leaflet-container {
+  background: #0d1620 !important;
+  font-family: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', system-ui, sans-serif !important;
+}
+
+/* Crisp Dark-Glass GIS Popup Styling */
+.leaflet-popup-content-wrapper {
+  border-radius: 12px !important;
+  padding: 0 !important;
+  background: rgba(18, 22, 29, 0.95) !important;
+  color: #f8fafc !important;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 20px 44px -10px rgba(0, 0, 0, 0.65) !important;
+  backdrop-filter: blur(10px);
+  overflow: hidden;
+}
+
+.leaflet-popup-content {
+  margin: 0 !important;
+  min-width: 250px;
+  max-width: 295px;
+}
+
+.leaflet-popup-tip {
+  background: rgba(18, 22, 29, 0.95) !important;
+}
+
+.leaflet-container a.leaflet-popup-close-button {
+  top: 8px !important;
+  right: 8px !important;
+  width: 24px !important;
+  height: 24px !important;
+  line-height: 22px !important;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #cbd5e1 !important;
+  font-size: 16px !important;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.leaflet-container a.leaflet-popup-close-button:hover {
+  background: rgba(21, 87, 160, 0.9);
+  color: #ffffff !important;
+}
+
+.kost-popup-card {
+  padding: 12px 14px 13px;
+}
+
+.kost-popup-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.3;
+  margin-bottom: 4px;
+}
+
+.kost-popup-price {
+  font-size: 13px;
+  font-weight: 700;
+  color: #34d399;
+  margin-bottom: 6px;
+}
+
+.kost-popup-addr {
+  font-size: 11.5px;
+  color: #cbd5e1;
+  line-height: 1.4;
+  margin-bottom: 10px;
+}
+
+.kost-popup-room-badge {
+  font-size: 11px;
+  font-weight: 600;
+  color: #e2e8f0;
+  background: rgba(255, 255, 255, 0.12);
+  padding: 2px 8px;
+  border-radius: 9999px;
+}
+
+.kost-popup-detail-btn {
+  flex: 1;
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 6px 8px;
+  border-radius: 8px;
+  transition: background-color 0.15s ease;
+}
+
+.kost-popup-detail-btn:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+/* Custom Luminous Blue Cluster Icons */
+.kost-cluster-icon {
+  background: transparent;
+  border: none;
+}
+
+.kost-cluster-bubble {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  font-weight: 800;
+  color: #ffffff;
+  border: 2.5px solid rgba(255, 255, 255, 0.92);
+  transition: transform 0.15s ease;
+}
+
+.kost-cluster-bubble:hover {
+  transform: scale(1.1);
+}
+
+.kost-cluster-sm {
+  width: 34px;
+  height: 34px;
+  font-size: 12px;
+  background: radial-gradient(circle at 30% 30%, #38bdf8, #0284c7);
+  box-shadow: 0 0 0 4px rgba(14, 165, 233, 0.28), 0 6px 14px rgba(0, 0, 0, 0.45);
+}
+
+.kost-cluster-md {
+  width: 40px;
+  height: 40px;
+  font-size: 13px;
+  background: radial-gradient(circle at 30% 30%, #3b82f6, #1d4ed8);
+  box-shadow: 0 0 0 5px rgba(37, 99, 235, 0.3), 0 6px 16px rgba(0, 0, 0, 0.5);
+}
+
+.kost-cluster-lg {
+  width: 46px;
+  height: 46px;
+  font-size: 14px;
+  background: radial-gradient(circle at 30% 30%, #2563eb, #1e3a8a);
+  box-shadow: 0 0 0 6px rgba(30, 58, 138, 0.35), 0 8px 18px rgba(0, 0, 0, 0.55);
+}
+
+.kost-pin-wrapper {
+  background: transparent;
+  border: none;
+}
+
+.kost-pin-selected {
+  z-index: 900 !important;
+}
+
+/* Clean Scale Bar & Attribution */
+.leaflet-control-scale {
+  margin-right: 12px !important;
+  margin-bottom: 6px !important;
+}
+
+.leaflet-control-scale-line {
+  background: rgba(18, 22, 29, 0.78) !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.75) !important;
+  border-top: none !important;
+  color: #f8fafc !important;
+  font-size: 10.5px !important;
+  font-weight: 600 !important;
+  padding: 2px 6px !important;
+  backdrop-filter: blur(4px);
+}
+
+.leaflet-control-attribution {
+  background: rgba(18, 22, 29, 0.72) !important;
+  color: #cbd5e1 !important;
+  font-size: 10px !important;
+  border-top-left-radius: 6px;
+}
+
+.leaflet-control-attribution a {
+  color: #7dd3fc !important;
+}
+
+/* Subtle Custom Scrollbars */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.45);
+  border-radius: 9999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.7);
+}
