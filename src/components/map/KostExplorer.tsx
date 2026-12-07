@@ -73,7 +73,7 @@ export default function KostExplorer({ initialKosts }: KostExplorerProps) {
   const [toastMsg, setToastMsg] = useState<string | null>(null);
   const [layoutSignal, setLayoutSignal] = useState(0);
 
-  // Map layer & basemap state (Satellite default, switchable via bottom-left Lapisan widget)
+  // Map layer & basemap state (Satellite default, clustering & labels off by default)
   const [basemap, setBasemap] = useState<BasemapId>('satellite');
   const [showSatelliteLabels, setShowSatelliteLabels] = useState(false);
   const [showHeatmap, setShowHeatmap] = useState(false);
