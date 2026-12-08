@@ -405,7 +405,7 @@ export default function KostExplorer({ initialKosts }: KostExplorerProps) {
     <div className="relative flex h-[calc(100vh-4rem)] w-full overflow-hidden bg-[#0d1620]">
       {/* ================= LEFT CHARCOAL VERTICAL ICON RAIL ================= */}
       <aside
-        className={`z-[600] flex h-full shrink-0 flex-col justify-between border-r border-white/10 bg-[#1b1d21] text-slate-300 transition-[width] duration-200 select-none ${
+        className={`z-[600] flex h-full shrink-0 flex-col justify-between border-r border-white/10 bg-[#1b1d21] text-slate-300 select-none ${
           railExpanded ? 'w-48' : 'w-[52px]'
         }`}
       >

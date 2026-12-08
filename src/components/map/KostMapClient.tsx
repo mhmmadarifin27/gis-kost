@@ -238,13 +238,17 @@ export default function KostMapClient({
     };
   }, []);
 
-  // Re-measure Leaflet map size cleanly whenever panels change
+  // Re-measure Leaflet map size instantaneously via ResizeObserver without lag/jump
   useEffect(() => {
     const map = mapRef.current;
-    if (!map) return;
-    const t = window.setTimeout(() => map.invalidateSize({ animate: false }), 220);
-    return () => window.clearTimeout(t);
-  }, [layoutSignal]);
+    const el = containerRef.current;
+    if (!map || !el) return;
+    const ro = new ResizeObserver(() => {
+      map.invalidateSize({ animate: false, pan: false });
+    });
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
 
   // Cursor hint when pickMode active
   useEffect(() => {
