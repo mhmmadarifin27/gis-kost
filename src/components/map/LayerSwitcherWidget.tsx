@@ -14,6 +14,7 @@ interface LayerSwitcherWidgetProps {
   showSatelliteLabels: boolean;
   onToggleSatelliteLabels: () => void;
   shiftRight?: boolean;
+  railExpanded?: boolean;
 }
 
 // Real Palembang tile (z=13, x=6479, y=4164) for authentic Google Maps-style thumbnails
@@ -47,6 +48,7 @@ export default function LayerSwitcherWidget({
   showSatelliteLabels,
   onToggleSatelliteLabels,
   shiftRight = false,
+  railExpanded = false,
 }: LayerSwitcherWidgetProps) {
   const [open, setOpen] = useState(false);
   const rootRef = useRef<HTMLDivElement | null>(null);
@@ -72,12 +74,16 @@ export default function LayerSwitcherWidget({
     };
   }, []);
 
+  const leftClass = shiftRight
+    ? 'md:left-[400px] left-4'
+    : railExpanded
+      ? 'left-[156px]'
+      : 'left-4';
+
   return (
     <div
       ref={rootRef}
-      className={`absolute bottom-4 left-4 z-[510] flex items-end gap-2.5 transition-[left] duration-200 ${
-        shiftRight ? 'md:left-[400px]' : ''
-      }`}
+      className={`absolute bottom-4 z-[510] flex items-end gap-2.5 ${leftClass}`}
     >
       {/* Google Maps-Style Square Thumbnail Button */}
       <button
