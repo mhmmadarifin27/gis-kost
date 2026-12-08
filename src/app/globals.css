@@ -170,9 +170,14 @@
   z-index: 900 !important;
 }
 
-/* Clean Scale Bar & Attribution */
+/* Centered Bottom Scale Bar */
+.leaflet-bottom.leaflet-left {
+  left: 50% !important;
+  transform: translateX(-50%);
+}
+
 .leaflet-control-scale {
-  margin-left: 14px !important;
+  margin-left: 0 !important;
   margin-bottom: 14px !important;
 }
 
