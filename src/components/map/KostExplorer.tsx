@@ -403,9 +403,9 @@ export default function KostExplorer({ initialKosts }: KostExplorerProps) {
 
   return (
     <div className="relative flex h-[calc(100vh-4rem)] w-full overflow-hidden bg-[#0d1620]">
-      {/* ================= LEFT CHARCOAL VERTICAL ICON RAIL ================= */}
+      {/* ================= LEFT CHARCOAL VERTICAL ICON RAIL (OVERLAY ON EXPAND, NEVER PUSHES MAP) ================= */}
       <aside
-        className={`z-[600] flex h-full shrink-0 flex-col justify-between border-r border-white/10 bg-[#1b1d21] text-slate-300 select-none ${
+        className={`absolute inset-y-0 left-0 z-[600] flex h-full flex-col justify-between border-r border-white/10 bg-[#1b1d21] text-slate-300 shadow-2xl select-none ${
           railExpanded ? 'w-48' : 'w-[52px]'
         }`}
       >
@@ -549,7 +549,7 @@ export default function KostExplorer({ initialKosts }: KostExplorerProps) {
       </aside>
 
       {/* ================= MAIN FULL-BLEED MAP CANVAS + FLOATING HUD ================= */}
-      <main className="relative h-full min-w-0 flex-1">
+      <main className="relative h-full min-w-0 flex-1 pl-[52px]">
         <KostMapClient
           kosts={filteredKosts}
           totalKostCount={initialKosts.length}
