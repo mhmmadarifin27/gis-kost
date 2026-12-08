@@ -67,7 +67,7 @@ export default function KostExplorer({ initialKosts }: KostExplorerProps) {
   // Console state: starts clean full-bleed map
   const [activePanel, setActivePanel] = useState<ActivePanel>(null);
   const [railExpanded, setRailExpanded] = useState(false);
-  const [legendOpen, setLegendOpen] = useState(false);
+  const [legendOpen, setLegendOpen] = useState(true);
   const [quickSearchOpen, setQuickSearchOpen] = useState(false);
   const [quickSearchText, setQuickSearchText] = useState('');
   const [toastMsg, setToastMsg] = useState<string | null>(null);
@@ -922,7 +922,7 @@ export default function KostExplorer({ initialKosts }: KostExplorerProps) {
             <div className="w-56 rounded-xl border border-white/15 bg-[#161920]/92 p-3.5 text-white shadow-2xl backdrop-blur-md">
               <div className="mb-2 flex items-center justify-between border-b border-white/10 pb-2">
                 <p className="text-[10.5px] font-bold uppercase tracking-wider text-slate-300">
-                  Legenda Marker Kost
+                  Keterangan Warna Kost
                 </p>
                 <button
                   type="button"
