@@ -3,9 +3,12 @@ import './globals.css';
 import Navbar from '@/components/layout/Navbar';
 
 export const metadata: Metadata = {
-  title: 'SIG KOST — Sistem Informasi Geografis Kost Palembang',
+  title: 'TelusuriKost — Sistem Informasi Geografis Kost Palembang',
   description:
     'WebGIS interaktif berbasis Leaflet.js untuk memetakan lokasi, tipe (Putra/Putri/Campuran), jumlah kamar, dan harga kost di Kota Palembang & sekitarnya.',
+  icons: {
+    icon: '/logo.jpg',
+  },
 };
 
 export default function RootLayout({

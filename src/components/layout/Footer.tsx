@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import { MapPin } from 'lucide-react';
 
 export default function Footer() {
   return (
@@ -7,11 +6,13 @@ export default function Footer() {
       <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-center">
           <div className="flex items-start gap-3">
-            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#1557a0] text-white">
-              <MapPin className="h-5 w-5" />
-            </div>
+            <img
+              src="/logo.jpg"
+              alt="Logo TelusuriKost"
+              className="h-9 w-9 shrink-0 rounded-xl border border-slate-200 bg-white object-cover"
+            />
             <div>
-              <p className="text-sm font-bold text-slate-900">SIG KOST — Palembang</p>
+              <p className="text-sm font-bold text-slate-900">TelusuriKost — Palembang</p>
               <p className="mt-0.5 max-w-md text-xs text-slate-500">
                 Sistem Informasi Geografis pemetaan lokasi, tarif bulanan, dan kapasitas kost
                 di Kota Palembang &amp; sekitarnya berbasis Next.js, GeoJSON (WGS84), dan Leaflet.js.
@@ -40,7 +41,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-6 flex flex-col items-start justify-between gap-2 border-t border-slate-100 pt-5 text-xs text-slate-400 sm:flex-row sm:items-center">
-          <p>© {new Date().getFullYear()} SIG Kost Palembang — WebGIS Pemetaan Kost Kota Palembang.</p>
+          <p>© {new Date().getFullYear()} TelusuriKost Palembang — WebGIS Pemetaan Kost Kota Palembang.</p>
           <p>Data peta oleh Esri ArcGIS Online &amp; OpenStreetMap • Proyeksi EPSG:4326</p>
         </div>
       </div>

@@ -14,9 +14,9 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Kontak & Feedback — SIG Kost Palembang',
+  title: 'Kontak & Feedback — TelusuriKost Palembang',
   description:
-    'Hubungi pengembang SIG Kost Palembang untuk masukan, koreksi data kost, atau usulan penambahan lokasi kost baru.',
+    'Hubungi pengembang TelusuriKost Palembang untuk masukan, koreksi data kost, atau usulan penambahan lokasi kost baru.',
 };
 
 export default function ContactPage() {
@@ -56,7 +56,7 @@ export default function ContactPage() {
                 Kontak &amp; Feedback
               </div>
               <h1 className="mt-4 text-3xl font-extrabold tracking-tight text-white sm:text-4xl lg:text-[42px] lg:leading-[1.12]">
-                Hubungi Pengembang SIG Kost Palembang
+                Hubungi Pengembang TelusuriKost
               </h1>
               <p className="mt-3.5 text-sm leading-relaxed text-slate-200/90 sm:text-base">
                 Menemukan perubahan tarif kost, titik lokasi yang perlu dikoreksi, atau ingin

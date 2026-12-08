@@ -9,7 +9,6 @@ import {
   Search,
   Megaphone,
   MessageSquare,
-  MapPin,
   Compass,
   Info,
   Mail,
@@ -57,12 +56,14 @@ export default function Navbar() {
           </button>
 
           <Link href="/" className="ml-3 flex items-center gap-2.5 group">
-            <div className="relative flex h-8 w-8 shrink-0 items-center justify-center rounded-full border-2 border-white/85 bg-gradient-to-br from-sky-400 via-blue-600 to-blue-900 shadow-inner transition-transform group-hover:scale-105">
-              <MapPin className="h-4 w-4 text-white drop-shadow" />
-            </div>
+            <img
+              src="/logo.jpg"
+              alt="Logo TelusuriKost"
+              className="h-9 w-9 shrink-0 rounded-full border-2 border-white/85 bg-white object-cover shadow-sm transition-transform group-hover:scale-105"
+            />
             <div className="leading-none">
               <span className="block text-[15px] font-extrabold tracking-wider text-white sm:text-base">
-                SIG KOST
+                TelusuriKost
               </span>
               <span className="mt-0.5 hidden text-[10.5px] font-medium tracking-wide text-white/80 sm:block">
                 Sistem Informasi Geografis Kost Palembang

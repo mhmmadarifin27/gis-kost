@@ -23,7 +23,7 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Tentang & Metodologi — SIG Kost Palembang',
+  title: 'Tentang & Metodologi — TelusuriKost Palembang',
   description:
     'Informasi sistem, statistik sebaran 154 kost Palembang, metodologi pembersihan koordinat WGS84, deduplikasi spasial, dan teknologi WebGIS Leaflet.js.',
 };
@@ -72,10 +72,10 @@ export default function AboutPage() {
                   WebGIS • EPSG:4326 (WGS84) • Leaflet.js
                 </div>
                 <h1 className="mt-4 text-3xl font-extrabold tracking-tight text-white sm:text-4xl lg:text-[42px] lg:leading-[1.12]">
-                  Tentang SIG Kost Palembang
+                  Tentang TelusuriKost Palembang
                 </h1>
                 <p className="mt-3.5 text-sm leading-relaxed text-slate-200/90 sm:text-base">
-                  Sistem Informasi Geografis berbasis web untuk memetakan sebaran lokasi, tarif
+                  <strong className="text-white">TelusuriKost</strong> adalah Sistem Informasi Geografis berbasis web untuk memetakan sebaran lokasi, tarif
                   bulanan, kategori hunian, dan kapasitas kamar kost di Kota Palembang &amp;
                   sekitarnya—dibangun dari gabungan survei lapangan yang telah diaudit dan
                   dinormalisasi secara spasial.

@@ -4,9 +4,9 @@ import { getAllKostSync } from '@/lib/kost-repository';
 import KostExplorer from '@/components/map/KostExplorer';
 
 export const metadata: Metadata = {
-  title: 'SIG KOST — Sistem Informasi Geografis Kost Palembang',
+  title: 'TelusuriKost — Sistem Informasi Geografis Kost Palembang',
   description:
-    'WebGIS interaktif bergaya command-console dengan Leaflet.js untuk memetakan 154 lokasi kost di Kota Palembang lengkap dengan tarif, analisis radius, heatmap, dan ekspor GeoJSON.',
+    'WebGIS interaktif dengan Leaflet.js untuk memetakan 154 lokasi kost di Kota Palembang lengkap dengan tarif, analisis radius, peta kepadatan, dan ekspor GeoJSON.',
 };
 
 export default function HomePage() {
