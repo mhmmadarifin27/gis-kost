@@ -996,7 +996,6 @@ export default function KostExplorer({ initialKosts }: KostExplorerProps) {
           showSatelliteLabels={showSatelliteLabels}
           onToggleSatelliteLabels={() => setShowSatelliteLabels((v) => !v)}
           shiftRight={Boolean(activePanel)}
-          railExpanded={railExpanded}
         />
 
         {/* Toast Notification */}
