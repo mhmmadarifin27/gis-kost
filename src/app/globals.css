@@ -172,8 +172,8 @@
 
 /* Clean Scale Bar & Attribution */
 .leaflet-control-scale {
-  margin-right: 12px !important;
-  margin-bottom: 6px !important;
+  margin-left: 14px !important;
+  margin-bottom: 14px !important;
 }
 
 .leaflet-control-scale-line {

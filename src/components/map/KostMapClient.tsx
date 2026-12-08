@@ -195,7 +195,7 @@ export default function KostMapClient({
       maxZoom: 19,
     });
 
-    L.control.scale({ position: 'bottomright', imperial: false, maxWidth: 115 }).addTo(map);
+    L.control.scale({ position: 'bottomleft', imperial: false, maxWidth: 115 }).addTo(map);
 
     const cfg = BASEMAPS.satellite;
     tileLayerRef.current = L.tileLayer(cfg.url, {
