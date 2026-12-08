@@ -403,9 +403,9 @@ export default function KostExplorer({ initialKosts }: KostExplorerProps) {
 
   return (
     <div className="relative flex h-[calc(100vh-4rem)] w-full overflow-hidden bg-[#0d1620]">
-      {/* ================= LEFT CHARCOAL VERTICAL ICON RAIL (OVERLAY ON EXPAND, NEVER PUSHES MAP) ================= */}
+      {/* ================= LEFT CHARCOAL VERTICAL ICON RAIL ================= */}
       <aside
-        className={`absolute inset-y-0 left-0 z-[600] flex h-full flex-col justify-between border-r border-white/10 bg-[#1b1d21] text-slate-300 shadow-2xl select-none ${
+        className={`z-[600] flex h-full shrink-0 flex-col justify-between border-r border-white/10 bg-[#1b1d21] text-slate-300 select-none ${
           railExpanded ? 'w-48' : 'w-[52px]'
         }`}
       >
@@ -549,7 +549,7 @@ export default function KostExplorer({ initialKosts }: KostExplorerProps) {
       </aside>
 
       {/* ================= MAIN FULL-BLEED MAP CANVAS + FLOATING HUD ================= */}
-      <main className="relative h-full min-w-0 flex-1 pl-[52px]">
+      <main className="relative h-full min-w-0 flex-1">
         <KostMapClient
           kosts={filteredKosts}
           totalKostCount={initialKosts.length}
@@ -573,11 +573,7 @@ export default function KostExplorer({ initialKosts }: KostExplorerProps) {
 
         {/* ================= LEFT SLIDE-OVER CONSOLE DRAWER ================= */}
         {activePanel && (
-          <div
-            className={`absolute bottom-3 top-3 z-[520] flex w-[calc(100%-1.5rem)] max-w-[375px] flex-col overflow-hidden rounded-xl border border-white/15 bg-[#161920]/95 text-slate-100 shadow-2xl backdrop-blur-md ${
-              railExpanded ? 'left-[152px]' : 'left-3'
-            }`}
-          >
+          <div className="absolute bottom-3 left-3 top-3 z-[520] flex w-[calc(100%-1.5rem)] max-w-[375px] flex-col overflow-hidden rounded-xl border border-white/15 bg-[#161920]/95 text-slate-100 shadow-2xl backdrop-blur-md">
             {/* Drawer Header */}
             <div className="flex items-center justify-between border-b border-white/10 bg-black/30 px-4 py-3">
               <div className="flex items-center gap-2">
