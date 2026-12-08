@@ -573,7 +573,11 @@ export default function KostExplorer({ initialKosts }: KostExplorerProps) {
 
         {/* ================= LEFT SLIDE-OVER CONSOLE DRAWER ================= */}
         {activePanel && (
-          <div className="absolute bottom-3 left-3 top-3 z-[520] flex w-[calc(100%-1.5rem)] max-w-[375px] flex-col overflow-hidden rounded-xl border border-white/15 bg-[#161920]/95 text-slate-100 shadow-2xl backdrop-blur-md">
+          <div
+            className={`absolute bottom-3 top-3 z-[520] flex w-[calc(100%-1.5rem)] max-w-[375px] flex-col overflow-hidden rounded-xl border border-white/15 bg-[#161920]/95 text-slate-100 shadow-2xl backdrop-blur-md ${
+              railExpanded ? 'left-[152px]' : 'left-3'
+            }`}
+          >
             {/* Drawer Header */}
             <div className="flex items-center justify-between border-b border-white/10 bg-black/30 px-4 py-3">
               <div className="flex items-center gap-2">
